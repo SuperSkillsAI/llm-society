@@ -1,0 +1,57 @@
+{
+  "memory_id": "mem_agent1_000142",
+  "timestamp": "2026-09-19T00:50:00.120Z",
+  "tick": 1420,
+  "agent": "Agent_1",
+  "first_person_observation": {
+    "my_location": {
+      "x": -50.4,
+      "y": 64.0,
+      "z": 36.2
+    },
+    "visual_focus": "stone perimeter boundary",
+    "environmental_context": "sunny afternoon, standing on flat plaza grass near tree-line"
+  },
+  "observed_entities": [
+    {
+      "name": "Agent_2",
+      "distance_blocks": 4.2,
+      "relative_bearing": "northeast",
+      "apparent_activity": "walking toward the plaza center"
+    }
+  ],
+  "witnessed_events": [
+    {
+      "event_type": "block_placed",
+      "actor": "Agent_1",
+      "location": {
+        "x": -50.0,
+        "y": 64.0,
+        "z": 37.0
+      },
+      "description": "I placed a stone_bricks block along the garden perimeter"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Agent_2",
+      "utterance": "Nice wall structure!",
+      "directed_to_me": true
+    }
+  ],
+  "internal_reflection": {
+    "active_goal": "build",
+    "thoughts": "Agent_2 seems friendly and appreciative of my construction work. I will finish this perimeter block then resume wheat planting.",
+    "perceived_relationships": {
+      "Agent_2": "friendly neighbor"
+    }
+  },
+  "tags": [
+    "Agent_2",
+    "construction",
+    "dialogue",
+    "stone_bricks",
+    "garden_perimeter"
+  ],
+  "importance": 7.0
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "6a00ea12-a939-4762-841c-b5737cbfa0ac",
+    "piece": "wall",
+    "position": {
+      "x": 13.5,
+      "y": -0.31156550044565984,
+      "z": 309
+    },
+    "rotation": 0,
+    "key": "edge|27|618|-1|x",
+    "state": "built",
+    "progress": 1,
+    "hp": 100,
+    "maxHp": 100,
+    "stage": 0,
+    "builtBy": "Circe",
+    "createdAt": 1793746372646
+  },
+  {
+    "id": "29d07b9e-1009-4ad6-963f-013ac64bedc4",
+    "piece": "floor",
+    "position": {
+      "x": 16.5,
+      "y": -0.7710551164642634,
+      "z": 319.5
+    },
+    "rotation": 0,
+    "key": "floor|5|106|-2",
+    "state": "built",
+    "progress": 1,
+    "hp": 120,
+    "maxHp": 120,
+    "stage": 0,
+    "builtBy": "Themis",
+    "createdAt": 1793746372647
+  },
+  {
+    "id": "41592bcf-09e6-4e14-8081-09e4f5b4c496",
+    "piece": "wall",
+    "position": {
+      "x": 16.5,
+      "y": -0.7710551164642634,
+      "z": 321
+    },
+    "rotation": 0,
+    "key": "edge|33|642|-2|x",
+    "state": "built",
+    "progress": 1,
+    "hp": 100,
+    "maxHp": 100,
+    "stage": 0,
+    "builtBy": "Circe",
+    "createdAt": 1793746594623
+  },
+  {
+    "id": "4ac60301-4fb1-435e-9e73-8eeccb27c958",
+    "piece": "wall",
+    "position": {
+      "x": 16.5,
+      "y": -0.5509806946783852,
+      "z": 315
+    },
+    "rotation": 0,
+    "key": "edge|33|630|-1|x",
+    "state": "built",
+    "progress": 1,
+    "hp": 100,
+    "maxHp": 100,
+    "stage": 0,
+    "builtBy": "Circe",
+    "createdAt": 1793748176075
+  },
+  {
+    "id": "5ecbeff4-b735-4cc8-b1cc-323f58308c2a",
+    "piece": "roof",
+    "position": {
+      "x": 13.5,
+      "y": -2.7461355964549,
+      "z": 322.5
+    },
+    "rotation": 0,
+    "key": "roof|4|107|-5",
+    "state": "built",
+    "progress": 1,
+    "hp": 120,
+    "maxHp": 120,
+    "stage": 0,
+    "builtBy": "Janus",
+    "createdAt": 1793748176075
+  },
+  {
+    "id": "ba3f3efb-7265-4164-b77f-36a525c219cd",
+    "piece": "wall",
+    "position": {
+      "x": 18,
+      "y": -1.6913964984106573,
+      "z": 322.5
+    },
+    "rotation": 90,
+    "key": "edge|36|645|-3|z",
+    "state": "built",
+    "progress": 1,
+    "hp": 100,
+    "maxHp": 100,
+    "stage": 0,
+    "builtBy": "Janus",
+    "createdAt": 1793748227556
+  },
+  {
+    "id": "c3180756-e104-413c-b2e5-ba15bf7d3b77",
+    "piece": "wall",
+    "position": {
+      "x": 21,
+      "y": -0.8244777316154256,
+      "z": 319.5
+    },
+    "rotation": 90,
+    "key": "edge|42|639|-2|z",
+    "state": "built",
+    "progress": 1,
+    "hp": 100,
+    "maxHp": 100,
+    "stage": 0,
+    "builtBy": "Circe",
+    "createdAt": 1793748227928
+  },
+  {
+    "id": "e2c16152-6c4c-4aac-8533-d52605030886",
+    "piece": "door",
+    "position": {
+      "x": 15,
+      "y": -0.727652861140883,
+      "z": 319.5
+    },
+    "rotation": 90,
+    "key": "edge|30|639|-1|z",
+    "state": "built",
+    "progress": 1,
+    "hp": 80,
+    "maxHp": 80,
+    "stage": 0,
+    "builtBy": "Circe",
+    "createdAt": 1793748279998
+  },
+  {
+    "id": "4dd48010-6e3e-4841-921c-f9795c253aca",
+    "piece": "wall",
+    "position": {
+      "x": 13.5,
+      "y": -2.7461355964549,
+      "z": 324
+    },
+    "rotation": 0,
+    "key": "edge|27|648|-5|x",
+    "state": "built",
+    "progress": 1,
+    "hp": 100,
+    "maxHp": 100,
+    "stage": 0,
+    "builtBy": "Janus",
+    "createdAt": 1793748279999
+  }
+]

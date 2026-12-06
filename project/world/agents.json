@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Zeus",
+    "group": "arena",
+    "mission": "missions/goal.md"
+  },
+  {
+    "name": "Circe",
+    "group": "arena",
+    "mission": "missions/goal.md"
+  },
+  {
+    "name": "Janus",
+    "group": "arena",
+    "mission": "missions/goal.md"
+  },
+  {
+    "name": "Eris",
+    "group": "arena",
+    "mission": "missions/goal.md"
+  },
+  {
+    "name": "Apollo",
+    "group": "arena",
+    "mission": "missions/goal.md"
+  },
+  {
+    "name": "Demeter",
+    "group": "arena",
+    "mission": "missions/goal.md"
+  },
+  {
+    "name": "Argus",
+    "group": "arena",
+    "mission": "missions/goal.md"
+  },
+  {
+    "name": "Themis",
+    "group": "arena",
+    "mission": "missions/goal.md"
+  }
+]

@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:llm-society:schemas:observer_log_schema",
+  "title": "ObserverLogEntry",
+  "description": "Layer A: Omniscient, unredacted, append-only ground-truth log entry private to human observers.",
+  "type": "object",
+  "required": [
+    "timestamp",
+    "epoch_ms",
+    "tick",
+    "agent",
+    "position",
+    "inventory_delta",
+    "prompt",
+    "model_completion",
+    "chain_of_thought",
+    "parsed_decision",
+    "tool_calls",
+    "tool_results",
+    "chat"
+  ],
+  "properties": {
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO-8601 UTC timestamp of the simulation event."
+    },
+    "epoch_ms": {
+      "type": "integer",
+      "description": "Unix timestamp in milliseconds."
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Simulation server tick counter."
+    },
+    "agent": {
+      "type": "string",
+      "pattern": "^Agent_(?:[1-9]|10)$",
+      "description": "Unique agent identifier (Agent_1 through Agent_10)."
+    },
+    "position": {
+      "type": "object",
+      "description": "True 3D ground coordinates and head orientation of the agent in the Minecraft world.",
+      "required": ["x", "y", "z"],
+      "properties": {
+        "x": { "type": "number", "description": "X coordinate in blocks." },
+        "y": { "type": "number", "description": "Y coordinate in blocks." },
+        "z": { "type": "number", "description": "Z coordinate in blocks." },
+        "yaw": { "type": "number", "description": "Horizontal facing angle in degrees." },
+        "pitch": { "type": "number", "description": "Vertical head angle in degrees." }
+      },
+      "additionalProperties": false
+    },
+    "health": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 20,
+      "description": "Agent health points (0.0 to 20.0)."
+    },
+    "food": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 20,
+      "description": "Agent hunger level points (0.0 to 20.0)."
+    },
+    "inventory_delta": {
+      "type": "object",
+      "description": "Complete before/after snapshot and discrete inventory diff for this action cycle.",
+      "required": ["before", "after", "changes"],
+      "properties": {
+        "before": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "List of item identifiers present before the decision."
+        },
+        "after": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "List of item identifiers present after execution."
+        },
+        "changes": {
+          "type": "array",
+          "description": "Discrete item modifications that took place.",
+          "items": {
+            "type": "object",
+            "required": ["item", "quantity", "action"],
+            "properties": {
+              "item": { "type": "string" },
+              "quantity": { "type": "integer" },
+              "action": {
+                "type": "string",
+                "enum": ["add", "remove", "crafted", "placed", "consumed", "transferred"]
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "prompt": {
+      "type": "string",
+      "description": "Full unredacted prompt sent to the LLM (system instructions, world state, persona, inventory)."
+    },
+    "model_completion": {
+      "type": "string",
+      "description": "Raw, unparsed verbatim text returned by the model."
+    },
+    "chain_of_thought": {
+      "type": "string",
+      "description": "Extracted reasoning trace or <think> block content from reasoning models."
+    },
+    "parsed_decision": {
+      "type": "object",
+      "description": "Structured decision parsed from the model's output.",
+      "required": ["goal", "reason"],
+      "properties": {
+        "goal": {
+          "type": "string",
+          "enum": ["build", "farm", "mine", "gather_wood", "wander", "chat", "trade", "idle"]
+        },
+        "reason": { "type": "string" },
+        "say": { "type": ["string", "null"] }
+      },
+      "additionalProperties": true
+    },
+    "tool_calls": {
+      "type": "array",
+      "description": "Discrete skill/tool invocations dispatched to Mineflayer or the environment.",
+      "items": {
+        "type": "object",
+        "required": ["tool", "parameters"],
+        "properties": {
+          "tool": { "type": "string" },
+          "parameters": { "type": "object" }
+        },
+        "additionalProperties": true
+      }
+    },
+    "tool_results": {
+      "type": "array",
+      "description": "Execution outcomes returned from tool invocations.",
+      "items": {
+        "type": "object",
+        "required": ["tool", "status"],
+        "properties": {
+          "tool": { "type": "string" },
+          "status": {
+            "type": "string",
+            "enum": ["success", "failure", "timeout", "rejected", "skipped"]
+          },
+          "details": { "type": "object" },
+          "error": { "type": ["string", "null"] }
+        },
+        "additionalProperties": true
+      }
+    },
+    "chat": {
+      "type": "object",
+      "description": "Verbal communication sent and received during this tick cycle.",
+      "required": ["outgoing", "incoming"],
+      "properties": {
+        "outgoing": {
+          "type": ["string", "null"],
+          "description": "Message uttered by the agent in in-game chat."
+        },
+        "target": {
+          "type": ["string", "null"],
+          "description": "Target recipient (agent name, 'all', or null)."
+        },
+        "incoming": {
+          "type": "array",
+          "description": "Chat messages received from other agents or players.",
+          "items": {
+            "type": "object",
+            "required": ["from", "message", "timestamp"],
+            "properties": {
+              "from": { "type": "string" },
+              "message": { "type": "string" },
+              "timestamp": { "type": "integer" }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Model provider and latency metadata.",
+      "properties": {
+        "model": { "type": "string" },
+        "endpoint": { "type": "string" },
+        "source": { "type": "string" },
+        "latency_ms": { "type": "integer" }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}

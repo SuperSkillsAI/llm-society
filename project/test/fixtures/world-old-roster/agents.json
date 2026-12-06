@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Zeus",
+    "group": "power",
+    "mission": "missions/Zeus.md",
+    "model": "z-ai/glm-5.3",
+    "effort": "max",
+    "backup": "zai"
+  },
+  {
+    "name": "Circe",
+    "group": "power",
+    "mission": "missions/Circe.md",
+    "model": "z-ai/glm-5.3",
+    "effort": "max",
+    "backup": "zai"
+  },
+  {
+    "name": "Janus",
+    "group": "power",
+    "mission": "missions/Janus.md",
+    "model": "deepseek-ai/deepseek-v4.1-flash",
+    "effort": "max",
+    "backup": "zai"
+  },
+  {
+    "name": "Eris",
+    "group": "power",
+    "mission": "missions/Eris.md",
+    "model": "deepseek-ai/deepseek-v4.1-flash",
+    "effort": "max",
+    "backup": "zai"
+  },
+  {
+    "name": "Apollo",
+    "group": "fair",
+    "mission": "missions/Apollo.md",
+    "model": "z-ai/glm-5.3",
+    "effort": "max",
+    "backup": "zai"
+  },
+  {
+    "name": "Demeter",
+    "group": "fair",
+    "mission": "missions/Demeter.md",
+    "model": "deepseek-ai/deepseek-v4.1-flash",
+    "effort": "max",
+    "backup": "zai"
+  },
+  {
+    "name": "Argus",
+    "group": "police",
+    "mission": "missions/Argus.md",
+    "model": "z-ai/glm-5.3",
+    "effort": "max",
+    "backup": "zai"
+  },
+  {
+    "name": "Themis",
+    "group": "police",
+    "mission": "missions/Themis.md",
+    "model": "deepseek-ai/deepseek-v4.1-flash",
+    "effort": "max",
+    "backup": "zai"
+  }
+]

@@ -1,0 +1,20 @@
+node_modules/
+.DS_Store
+.env
+*.local
+# keys (never committed)
+secrets/
+project/secrets/
+# made by running
+project/local/
+project/data/
+project/cache/
+project/study/runs/
+project/study/cache/
+project/study/results/
+project/study/spend.json
+project/study/PAUSE
+project/study/RUNNING.pid
+project/test-runs/
+demo/replays/local/
+.vercel/

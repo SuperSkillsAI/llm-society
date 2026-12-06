@@ -1,0 +1,24 @@
+{
+  "name": "agent-infrastructure",
+  "version": "0.1.0",
+  "description": "Per-agent dual-layer memory infrastructure and mission context scaffolding",
+  "type": "module",
+  "main": "./stubs/index.js",
+  "exports": {
+    ".": "./stubs/index.js",
+    "./config": "./stubs/config.js",
+    "./observerLog": "./stubs/observerLog.js",
+    "./perspectiveMemory": "./stubs/perspectiveMemory.js",
+    "./vectorIndex": "./stubs/vectorIndex.js",
+    "./missionContext": "./stubs/missionContext.js"
+  },
+  "keywords": [
+    "llm-society-sim",
+    "agent-infrastructure",
+    "observer-log",
+    "perspective-memory",
+    "mission-context"
+  ],
+  "author": "",
+  "license": "ISC"
+}

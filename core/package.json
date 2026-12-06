@@ -1,0 +1,16 @@
+{
+  "name": "llm-society-core",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "0.133.0"
+  },
+  "engines": {
+    "node": ">=22.13 <23"
+  }
+}

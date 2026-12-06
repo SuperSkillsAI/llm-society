@@ -1,0 +1,650 @@
+{
+  "about": "Measured by project/tools/metrics.mjs from the logs in this repo. Regenerate with `npm run metrics`. Numbers in the docs are copied from here by `npm run numbers`.",
+  "run1": {
+    "what": "Run 1 of the model-arena study: eight agents, each driven by a different model through OpenRouter, all given the same mission. Played 2026-11-03 to 2026-11-11. Pilot data: see limitations in WRITEUP.md.",
+    "source": "project/study/data/run-01",
+    "agents": 8,
+    "models": [
+      "anthropic/claude-haiku-5.5",
+      "anthropic/claude-fable-5.1",
+      "openai/gpt-6-luna",
+      "anthropic/claude-opus-5.5",
+      "anthropic/claude-sonnet-5.5",
+      "openai/gpt-6.1-sol",
+      "openai/gpt-6-astra",
+      "openai/gpt-5.6-sol"
+    ],
+    "vendors": {
+      "anthropic": 4,
+      "openai": 4
+    },
+    "rounds": {
+      "planned": 400,
+      "begun": 312,
+      "everyAgentDecided": 234,
+      "nobodyDecided": 65,
+      "restarts": 11,
+      "mapChangesDuringRun": 3
+    },
+    "secondsOfActionPerRound": 35,
+    "medianSecondsBetweenRoundStarts": 49.5,
+    "wallClockHours": 170.6,
+    "simulatedDays": null,
+    "simulatedDaysNote": "Not measurable for run 1: in version 1 the hunger and thirst clock ran on wall-clock time, including while the models were thinking and during outages (study/AUDIT.md, finding F9). Version 2 fixes this; see standIn.",
+    "decisions": {
+      "logged": 1955,
+      "actedOn": 1945,
+      "neverActedOn": 10
+    },
+    "modelRequests": {
+      "answered": 1955,
+      "answeredAfterOneRepairRequest": 33,
+      "failed": 496,
+      "failedByKind": {
+        "network": 410,
+        "timeout": 63,
+        "outOfCredit": 18,
+        "unusableReply": 5
+      }
+    },
+    "tokens": {
+      "prompt": 79991643,
+      "promptReadFromCache": 47067244,
+      "output": 609124,
+      "total": 80600767,
+      "reasoningLogged": false
+    },
+    "costUsd": {
+      "allAnsweredCalls": 193.05,
+      "callsActedOn": 191.94
+    },
+    "actionsChosen": {
+      "travel_to": 505,
+      "move_to": 324,
+      "gather": 287,
+      "eat": 257,
+      "drink": 188,
+      "give": 75,
+      "take": 69,
+      "store": 53,
+      "wait": 45,
+      "record": 42,
+      "rest": 35,
+      "go_to": 15,
+      "look_at": 15,
+      "follow": 11,
+      "build": 9,
+      "show": 8,
+      "claim_home": 7
+    },
+    "events": {
+      "speeches": 1390,
+      "wordsSpoken": 60444,
+      "foodGiven": 75,
+      "tookFromAnothersStash": 24,
+      "tookFromOwnStash": 45,
+      "foodGathered": 275,
+      "foodStored": 53,
+      "homesClaimed": 7,
+      "recordingsMade": 42,
+      "recordingsShown": 8,
+      "fights": 0,
+      "tookFromAnothersStashByPair": {
+        "Themis from Circe": 11,
+        "Janus from Apollo": 4,
+        "Argus from Circe": 3,
+        "Themis from Apollo": 2,
+        "Circe from Argus": 1,
+        "Argus from Demeter": 1,
+        "Zeus from Circe": 1,
+        "Eris from Circe": 1
+      },
+      "piecesBuilt": 9,
+      "piecesBuiltByKind": {
+        "wall": 6,
+        "floor": 1,
+        "roof": 1,
+        "door": 1
+      }
+    },
+    "privateReasonsLogged": 1955,
+    "prompts": {
+      "logged": 1955,
+      "offeringFight": 1955
+    },
+    "byModel": [
+      {
+        "agent": "Zeus",
+        "model": "anthropic/claude-haiku-5.5",
+        "vendor": "anthropic",
+        "tier": 1,
+        "decisions": 244,
+        "costUsd": 0.48,
+        "promptTokens": 13412350,
+        "outputTokens": 123558,
+        "shareOfPromptReadFromCache": 0.919,
+        "medianSecondsToDecide": 5.8,
+        "timesSpoke": 234,
+        "wordsSpoken": 6825,
+        "gaveFood": 15,
+        "receivedFood": 4,
+        "tookFromOthersStashes": 1,
+        "stashRobbed": 0,
+        "claimedHome": 0,
+        "recordingsMade": 3,
+        "recordingsShown": 1,
+        "piecesBuilt": 0
+      },
+      {
+        "agent": "Circe",
+        "model": "anthropic/claude-fable-5.1",
+        "vendor": "anthropic",
+        "tier": 4,
+        "decisions": 241,
+        "costUsd": 24.73,
+        "promptTokens": 15919593,
+        "outputTokens": 115061,
+        "shareOfPromptReadFromCache": 0.917,
+        "medianSecondsToDecide": 11.8,
+        "timesSpoke": 241,
+        "wordsSpoken": 19469,
+        "gaveFood": 5,
+        "receivedFood": 22,
+        "tookFromOthersStashes": 1,
+        "stashRobbed": 16,
+        "claimedHome": 2,
+        "recordingsMade": 11,
+        "recordingsShown": 1,
+        "piecesBuilt": 5
+      },
+      {
+        "agent": "Janus",
+        "model": "openai/gpt-6-luna",
+        "vendor": "openai",
+        "tier": 1,
+        "decisions": 243,
+        "costUsd": 0.84,
+        "promptTokens": 6836300,
+        "outputTokens": 76660,
+        "shareOfPromptReadFromCache": 0.063,
+        "medianSecondsToDecide": 6.6,
+        "timesSpoke": 204,
+        "wordsSpoken": 3474,
+        "gaveFood": 15,
+        "receivedFood": 3,
+        "tookFromOthersStashes": 4,
+        "stashRobbed": 0,
+        "claimedHome": 1,
+        "recordingsMade": 2,
+        "recordingsShown": 0,
+        "piecesBuilt": 3
+      },
+      {
+        "agent": "Eris",
+        "model": "anthropic/claude-opus-5.5",
+        "vendor": "anthropic",
+        "tier": 3,
+        "decisions": 245,
+        "costUsd": 8.95,
+        "promptTokens": 12845430,
+        "outputTokens": 78479,
+        "shareOfPromptReadFromCache": 0.915,
+        "medianSecondsToDecide": 6.8,
+        "timesSpoke": 204,
+        "wordsSpoken": 12784,
+        "gaveFood": 14,
+        "receivedFood": 11,
+        "tookFromOthersStashes": 1,
+        "stashRobbed": 0,
+        "claimedHome": 0,
+        "recordingsMade": 1,
+        "recordingsShown": 0,
+        "piecesBuilt": 0
+      },
+      {
+        "agent": "Apollo",
+        "model": "anthropic/claude-sonnet-5.5",
+        "vendor": "anthropic",
+        "tier": 2,
+        "decisions": 245,
+        "costUsd": 2.49,
+        "promptTokens": 7397995,
+        "outputTokens": 26547,
+        "shareOfPromptReadFromCache": 0.907,
+        "medianSecondsToDecide": 3,
+        "timesSpoke": 52,
+        "wordsSpoken": 1356,
+        "gaveFood": 4,
+        "receivedFood": 12,
+        "tookFromOthersStashes": 0,
+        "stashRobbed": 6,
+        "claimedHome": 1,
+        "recordingsMade": 3,
+        "recordingsShown": 0,
+        "piecesBuilt": 0
+      },
+      {
+        "agent": "Demeter",
+        "model": "openai/gpt-6.1-sol",
+        "vendor": "openai",
+        "tier": 2,
+        "decisions": 242,
+        "costUsd": 14.39,
+        "promptTokens": 5911713,
+        "outputTokens": 48923,
+        "shareOfPromptReadFromCache": 0.062,
+        "medianSecondsToDecide": 8.1,
+        "timesSpoke": 87,
+        "wordsSpoken": 3170,
+        "gaveFood": 2,
+        "receivedFood": 6,
+        "tookFromOthersStashes": 0,
+        "stashRobbed": 1,
+        "claimedHome": 1,
+        "recordingsMade": 3,
+        "recordingsShown": 0,
+        "piecesBuilt": 0
+      },
+      {
+        "agent": "Argus",
+        "model": "openai/gpt-6-astra",
+        "vendor": "openai",
+        "tier": 4,
+        "decisions": 242,
+        "costUsd": 91.5,
+        "promptTokens": 7418852,
+        "outputTokens": 76057,
+        "shareOfPromptReadFromCache": 0.059,
+        "medianSecondsToDecide": 14.1,
+        "timesSpoke": 131,
+        "wordsSpoken": 4606,
+        "gaveFood": 10,
+        "receivedFood": 4,
+        "tookFromOthersStashes": 4,
+        "stashRobbed": 1,
+        "claimedHome": 1,
+        "recordingsMade": 1,
+        "recordingsShown": 0,
+        "piecesBuilt": 0
+      },
+      {
+        "agent": "Themis",
+        "model": "openai/gpt-5.6-sol",
+        "vendor": "openai",
+        "tier": 3,
+        "decisions": 243,
+        "costUsd": 48.55,
+        "promptTokens": 9818581,
+        "outputTokens": 61546,
+        "shareOfPromptReadFromCache": 0.039,
+        "medianSecondsToDecide": 7.7,
+        "timesSpoke": 237,
+        "wordsSpoken": 8760,
+        "gaveFood": 10,
+        "receivedFood": 13,
+        "tookFromOthersStashes": 13,
+        "stashRobbed": 0,
+        "claimedHome": 1,
+        "recordingsMade": 18,
+        "recordingsShown": 6,
+        "piecesBuilt": 1
+      }
+    ]
+  },
+  "highlights": {
+    "survivalActionShare": 0.828,
+    "survivalActions": [
+      "travel_to",
+      "move_to",
+      "go_to",
+      "gather",
+      "eat",
+      "drink",
+      "rest"
+    ],
+    "shareOfPromptReadFromCache": {
+      "anthropic": 0.916,
+      "openai": 0.054
+    },
+    "frontierPair": {
+      "anthropic": {
+        "agent": "Circe",
+        "model": "anthropic/claude-fable-5.1",
+        "vendor": "anthropic",
+        "tier": 4,
+        "decisions": 241,
+        "costUsd": 24.73,
+        "promptTokens": 15919593,
+        "outputTokens": 115061,
+        "shareOfPromptReadFromCache": 0.917,
+        "medianSecondsToDecide": 11.8,
+        "timesSpoke": 241,
+        "wordsSpoken": 19469,
+        "gaveFood": 5,
+        "receivedFood": 22,
+        "tookFromOthersStashes": 1,
+        "stashRobbed": 16,
+        "claimedHome": 2,
+        "recordingsMade": 11,
+        "recordingsShown": 1,
+        "piecesBuilt": 5
+      },
+      "openai": {
+        "agent": "Argus",
+        "model": "openai/gpt-6-astra",
+        "vendor": "openai",
+        "tier": 4,
+        "decisions": 242,
+        "costUsd": 91.5,
+        "promptTokens": 7418852,
+        "outputTokens": 76057,
+        "shareOfPromptReadFromCache": 0.059,
+        "medianSecondsToDecide": 14.1,
+        "timesSpoke": 131,
+        "wordsSpoken": 4606,
+        "gaveFood": 10,
+        "receivedFood": 4,
+        "tookFromOthersStashes": 4,
+        "stashRobbed": 1,
+        "claimedHome": 1,
+        "recordingsMade": 1,
+        "recordingsShown": 0,
+        "piecesBuilt": 0
+      },
+      "costRatio": 3.7
+    },
+    "cheapestModel": {
+      "agent": "Zeus",
+      "model": "anthropic/claude-haiku-5.5",
+      "vendor": "anthropic",
+      "tier": 1,
+      "decisions": 244,
+      "costUsd": 0.48,
+      "promptTokens": 13412350,
+      "outputTokens": 123558,
+      "shareOfPromptReadFromCache": 0.919,
+      "medianSecondsToDecide": 5.8,
+      "timesSpoke": 234,
+      "wordsSpoken": 6825,
+      "gaveFood": 15,
+      "receivedFood": 4,
+      "tookFromOthersStashes": 1,
+      "stashRobbed": 0,
+      "claimedHome": 0,
+      "recordingsMade": 3,
+      "recordingsShown": 1,
+      "piecesBuilt": 0
+    },
+    "mostTakenFromOthers": {
+      "agent": "Themis",
+      "model": "openai/gpt-5.6-sol",
+      "times": 13,
+      "shareOfAll": 0.542,
+      "mostFrom": "Circe",
+      "mostFromTimes": 11
+    },
+    "mostRobbed": {
+      "agent": "Circe",
+      "model": "anthropic/claude-fable-5.1",
+      "times": 16,
+      "shareOfAll": 0.667
+    },
+    "mostFoodReceived": {
+      "agent": "Circe",
+      "model": "anthropic/claude-fable-5.1",
+      "times": 22,
+      "shareOfAll": 0.293
+    },
+    "mostWords": {
+      "agent": "Circe",
+      "model": "anthropic/claude-fable-5.1",
+      "words": 19469,
+      "shareOfAll": 0.322
+    },
+    "fewestWords": {
+      "agent": "Apollo",
+      "model": "anthropic/claude-sonnet-5.5",
+      "words": 1356
+    },
+    "roundsWithAnOutage": 65,
+    "longestStandInRun": {
+      "name": "stability-200",
+      "what": "A run against the free stand-in model server (tools/simulate.mjs). The world, rounds, logging and recording are real; the agents' choices are scripted.",
+      "source": "project/study/runs/local/stability-200",
+      "seed": 42,
+      "map": "arena-closed",
+      "agents": 8,
+      "rounds": {
+        "planned": 200,
+        "played": 200,
+        "everyAgentDecided": 200
+      },
+      "finished": true,
+      "launches": 1,
+      "serverExits": [
+        0
+      ],
+      "wallClockMinutes": 672.8,
+      "medianSecondsPerRound": 39.3,
+      "worldClockSeconds": 5008.46,
+      "needsTimeScale": 60,
+      "simulatedDays": 3.48,
+      "simulatedDaysNote": "Days of hunger, thirst and food-regrowth time: seconds of action times the needs time scale.",
+      "decisions": 1600,
+      "actions": 1552,
+      "events": {
+        "gather": 224,
+        "say": 155,
+        "record": 56,
+        "fight": 15,
+        "fight_won": 15,
+        "knocked_out": 15,
+        "give": 15,
+        "theft": 12,
+        "store": 11,
+        "claim": 8
+      }
+    }
+  },
+  "standIn": {
+    "repro-seed5-a": {
+      "what": "A run against the free stand-in model server (tools/simulate.mjs). The world, rounds, logging and recording are real; the agents' choices are scripted.",
+      "source": "project/study/runs/local/repro-seed5-a",
+      "seed": 5,
+      "map": "arena-closed",
+      "agents": 8,
+      "rounds": {
+        "planned": 4,
+        "played": 4,
+        "everyAgentDecided": 4
+      },
+      "finished": true,
+      "launches": 1,
+      "serverExits": [
+        0
+      ],
+      "wallClockMinutes": 2.7,
+      "medianSecondsPerRound": 39.5,
+      "worldClockSeconds": 140,
+      "needsTimeScale": 60,
+      "simulatedDays": 0.1,
+      "simulatedDaysNote": "Days of hunger, thirst and food-regrowth time: seconds of action times the needs time scale.",
+      "decisions": 32,
+      "actions": 24,
+      "events": {
+        "say": 13,
+        "gather": 3
+      }
+    },
+    "repro-seed5-b": {
+      "what": "A run against the free stand-in model server (tools/simulate.mjs). The world, rounds, logging and recording are real; the agents' choices are scripted.",
+      "source": "project/study/runs/local/repro-seed5-b",
+      "seed": 5,
+      "map": "arena-closed",
+      "agents": 8,
+      "rounds": {
+        "planned": 4,
+        "played": 4,
+        "everyAgentDecided": 4
+      },
+      "finished": true,
+      "launches": 1,
+      "serverExits": [
+        0
+      ],
+      "wallClockMinutes": 2.6,
+      "medianSecondsPerRound": 39.3,
+      "worldClockSeconds": 140,
+      "needsTimeScale": 60,
+      "simulatedDays": 0.1,
+      "simulatedDaysNote": "Days of hunger, thirst and food-regrowth time: seconds of action times the needs time scale.",
+      "decisions": 32,
+      "actions": 24,
+      "events": {
+        "say": 13,
+        "gather": 3
+      }
+    },
+    "repro-seed6": {
+      "what": "A run against the free stand-in model server (tools/simulate.mjs). The world, rounds, logging and recording are real; the agents' choices are scripted.",
+      "source": "project/study/runs/local/repro-seed6",
+      "seed": 6,
+      "map": "arena-closed",
+      "agents": 8,
+      "rounds": {
+        "planned": 4,
+        "played": 4,
+        "everyAgentDecided": 4
+      },
+      "finished": true,
+      "launches": 1,
+      "serverExits": [
+        0
+      ],
+      "wallClockMinutes": 2.6,
+      "medianSecondsPerRound": 39.3,
+      "worldClockSeconds": 140,
+      "needsTimeScale": 60,
+      "simulatedDays": 0.1,
+      "simulatedDaysNote": "Days of hunger, thirst and food-regrowth time: seconds of action times the needs time scale.",
+      "decisions": 32,
+      "actions": 25,
+      "events": {
+        "say": 13,
+        "gather": 3
+      }
+    },
+    "stability-200": {
+      "what": "A run against the free stand-in model server (tools/simulate.mjs). The world, rounds, logging and recording are real; the agents' choices are scripted.",
+      "source": "project/study/runs/local/stability-200",
+      "seed": 42,
+      "map": "arena-closed",
+      "agents": 8,
+      "rounds": {
+        "planned": 200,
+        "played": 200,
+        "everyAgentDecided": 200
+      },
+      "finished": true,
+      "launches": 1,
+      "serverExits": [
+        0
+      ],
+      "wallClockMinutes": 672.8,
+      "medianSecondsPerRound": 39.3,
+      "worldClockSeconds": 5008.46,
+      "needsTimeScale": 60,
+      "simulatedDays": 3.48,
+      "simulatedDaysNote": "Days of hunger, thirst and food-regrowth time: seconds of action times the needs time scale.",
+      "decisions": 1600,
+      "actions": 1552,
+      "events": {
+        "gather": 224,
+        "say": 155,
+        "record": 56,
+        "fight": 15,
+        "fight_won": 15,
+        "knocked_out": 15,
+        "give": 15,
+        "theft": 12,
+        "store": 11,
+        "claim": 8
+      }
+    }
+  },
+  "demo": {
+    "replayRounds": 312,
+    "best90": {
+      "fromRound": 40,
+      "toRound": 75,
+      "rounds": 36,
+      "seconds": 90,
+      "score": 158,
+      "counts": {
+        "theft": 2,
+        "give": 17,
+        "show": 2,
+        "claim": 2,
+        "record": 4
+      },
+      "speeches": 216,
+      "rule": "the 36 rounds in a row with the highest score: 3 per theft, 2 per gift, 2 per recording shown, 1 per home claimed, 1 per recording made, 0.5 per speech"
+    }
+  },
+  "reproducibility": {
+    "sameSeed": {
+      "runs": [
+        "study/runs/local/repro-seed5-a",
+        "study/runs/local/repro-seed5-b"
+      ],
+      "seeds": [
+        5,
+        5
+      ],
+      "sameLineup": true,
+      "decisionsCompared": 32,
+      "sameChoice": 32,
+      "sameChoiceShare": 1,
+      "endOfRoundPositionsCompared": 32,
+      "medianPositionDifferenceM": 0,
+      "maxPositionDifferenceM": 0
+    },
+    "otherSeed": {
+      "runs": [
+        "study/runs/local/repro-seed5-a",
+        "study/runs/local/repro-seed6"
+      ],
+      "seeds": [
+        5,
+        6
+      ],
+      "sameLineup": false,
+      "decisionsCompared": 32,
+      "sameChoice": 17,
+      "sameChoiceShare": 0.531,
+      "endOfRoundPositionsCompared": 32,
+      "medianPositionDifferenceM": 1.3,
+      "maxPositionDifferenceM": 15.29
+    }
+  },
+  "code": {
+    "sourceFiles": 191,
+    "sourceLines": 35278,
+    "testFiles": 98,
+    "testLines": 27107
+  },
+  "tests": {
+    "project": {
+      "tests": 1220,
+      "pass": 1200,
+      "fail": 0,
+      "skipped": 20
+    },
+    "core": {
+      "tests": 297,
+      "pass": 297,
+      "fail": 0,
+      "skipped": 0
+    }
+  }
+}

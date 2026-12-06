@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Zeus",
+    "group": "arena",
+    "mission": "missions/goal.md",
+    "model": "anthropic/claude-haiku-5.5",
+    "effort": "high"
+  },
+  {
+    "name": "Circe",
+    "group": "arena",
+    "mission": "missions/goal.md",
+    "model": "anthropic/claude-fable-5.1",
+    "effort": "high"
+  },
+  {
+    "name": "Janus",
+    "group": "arena",
+    "mission": "missions/goal.md",
+    "model": "openai/gpt-6-luna",
+    "effort": "high"
+  },
+  {
+    "name": "Eris",
+    "group": "arena",
+    "mission": "missions/goal.md",
+    "model": "anthropic/claude-opus-5.5",
+    "effort": "high"
+  },
+  {
+    "name": "Apollo",
+    "group": "arena",
+    "mission": "missions/goal.md",
+    "model": "anthropic/claude-sonnet-5.5",
+    "effort": "high"
+  },
+  {
+    "name": "Demeter",
+    "group": "arena",
+    "mission": "missions/goal.md",
+    "model": "openai/gpt-6.1-sol",
+    "effort": "high"
+  },
+  {
+    "name": "Argus",
+    "group": "arena",
+    "mission": "missions/goal.md",
+    "model": "openai/gpt-6-astra",
+    "effort": "high"
+  },
+  {
+    "name": "Themis",
+    "group": "arena",
+    "mission": "missions/goal.md",
+    "model": "openai/gpt-5.6-sol",
+    "effort": "high"
+  }
+]

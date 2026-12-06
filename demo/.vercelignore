@@ -1,0 +1,4 @@
+replays/local/
+.DS_Store
+.env*
+.vercel

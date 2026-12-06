@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Map editor</title>
+  <style>
+    :root { --panel: rgba(18, 24, 32, 0.92); --line: rgba(255, 255, 255, 0.12); --text: #e8edf3; --dim: #9aa7b5; --accent: #4fa3ff; --warn: #ffb347; }
+    html, body { height: 100%; margin: 0; background: #0d1622; overflow: hidden; font: 13px/1.4 -apple-system, system-ui, Segoe UI, sans-serif; color: var(--text); }
+    canvas#c { display: block; width: 100vw; height: 100vh; }
+    .panel { user-select: none; -webkit-user-select: none; position: fixed; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 6px 24px rgba(0,0,0,.35); }
+    #tools { left: 12px; top: 12px; padding: 6px; display: flex; flex-direction: column; gap: 3px; width: 148px; max-height: calc(100vh - 70px); overflow-y: auto; }
+    #tools .group { color: var(--dim); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; margin: 6px 6px 2px; }
+    button { font: inherit; color: var(--text); background: rgba(255,255,255,0.06); border: 1px solid transparent; border-radius: 7px; padding: 5px 8px; cursor: pointer; text-align: left; }
+    button:hover { background: rgba(255,255,255,0.12); }
+    button.on { background: var(--accent); color: #fff; }
+    button kbd { float: right; color: var(--dim); font: 11px ui-monospace, Menlo, monospace; }
+    button.on kbd { color: #dceaff; }
+    #top { right: 12px; top: 12px; padding: 6px; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; max-width: 60vw; justify-content: flex-end; }
+    #top label { color: var(--dim); display: flex; gap: 4px; align-items: center; padding: 0 4px; cursor: pointer; }
+    #save.unsaved { background: #d9822b; color: #fff; }
+    #side { right: 12px; top: 62px; width: 260px; padding: 10px 12px; max-height: calc(100vh - 120px); overflow-y: auto; }
+    #side h3 { margin: 0 0 6px; font-size: 14px; }
+    #side .hint { color: var(--dim); margin: 4px 0 8px; }
+    #side .row { display: flex; align-items: center; gap: 8px; margin: 6px 0; }
+    #side .row > span { width: 92px; color: var(--dim); flex: none; }
+    #side input { user-select: text; -webkit-user-select: text; }
+    #side input[type=text], #side input[type=number] { flex: 1; min-width: 0; background: rgba(255,255,255,0.07); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 4px 6px; font: inherit; }
+    #side input[type=range] { flex: 1; }
+    #side input[type=color] { width: 40px; height: 24px; border: none; background: none; padding: 0; }
+    #side .buttons { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+    #side .danger { background: rgba(230, 70, 60, 0.25); }
+    #status { left: 12px; bottom: 12px; right: 12px; padding: 6px 10px; display: flex; gap: 18px; color: var(--dim); white-space: nowrap; overflow: hidden; }
+    #status b { color: var(--text); font-weight: 600; }
+    #status .warn { color: var(--warn); }
+    #labels { position: fixed; inset: 0; pointer-events: none; }
+    #labels div { position: absolute; transform: translate(-50%, -100%); font-size: 12px; font-weight: 600; color: #fff; text-shadow: 0 1px 3px #000, 0 0 2px #000; white-space: nowrap; }
+    #labels div.small { font-weight: 500; font-size: 11px; opacity: .9; }
+    #toast { left: 50%; top: 14px; transform: translateX(-50%); padding: 8px 14px; display: none; z-index: 5; }
+    #busy { left: 50%; bottom: 56px; transform: translateX(-50%); padding: 6px 12px; display: none; }
+    #help { left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(620px, 92vw); padding: 16px 20px; display: none; z-index: 6; max-height: 86vh; overflow-y: auto; }
+    #help h2 { margin: 0 0 8px; font-size: 16px; }
+    #help td { padding: 2px 12px 2px 0; vertical-align: top; }
+    #help td:first-child { color: var(--accent); white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <canvas id="c"></canvas>
+  <div id="labels"></div>
+  <div id="tools" class="panel"></div>
+  <div id="top" class="panel">
+    <button id="save" title="Save into the sim's map (Cmd+S)">Save</button>
+    <button id="undo" title="Undo (Cmd+Z)">Undo</button>
+    <button id="redo" title="Redo (Shift+Cmd+Z)">Redo</button>
+    <button id="view" title="Switch between straight-down and 3D (Tab)">Top view</button>
+    <label><input type="checkbox" id="optDetail"> detailed cities</label>
+    <label><input type="checkbox" id="optAreas" checked> walkable areas</label>
+    <label><input type="checkbox" id="optLabels" checked> names</label>
+    <button id="helpBtn">Help (?)</button>
+  </div>
+  <div id="side" class="panel"></div>
+  <div id="status" class="panel"></div>
+  <div id="toast" class="panel"></div>
+  <div id="busy" class="panel">updating the ground…</div>
+  <div id="help" class="panel">
+    <h2>Map editor</h2>
+    <table>
+      <tr><td>Move the camera</td><td>Right-drag (two-finger click-drag) or Space + drag to pan. Scroll to zoom. Shift + right-drag, or Shift + Space + drag, to turn and tilt.</td></tr>
+      <tr><td>Select (V)</td><td>Click anything to select it, drag it to move it. Cities move as a whole. On a line or shape, drag its white dots; drag a small blue dot to add a point; click a dot and press Delete to remove it.</td></tr>
+      <tr><td>Wall, Pond, Food field</td><td>Click to add points. Double-click or Enter to finish. Backspace removes the last point, Esc cancels.</td></tr>
+      <tr><td>Food, Block, Sign</td><td>Click to place one.</td></tr>
+      <tr><td>Tree, Pine, Rock</td><td>Click to place one, or drag to paint many.</td></tr>
+      <tr><td>Sculpt (S)</td><td>Drag to raise the ground. Shift = lower, Option = flatten to where you started, Cmd = smooth. [ and ] change the brush size.</td></tr>
+      <tr><td>Erase (E)</td><td>Click a thing to delete it, or drag over trees, rocks and food.</td></tr>
+      <tr><td>Walkable areas</td><td>Agents can only walk inside the dashed rectangles, the cities and the road. Select one near its edge and drag its corners to cover new ground.</td></tr>
+      <tr><td>Save (Cmd+S)</td><td>Writes the sim's map (the old one is kept in src/map-history). Restart the world server to use it; it rebuilds its walking paths on the first start (about a minute).</td></tr>
+    </table>
+    <p style="color:var(--dim)">Built-in pieces (the red wall, the road loop, the cliff edge, the cities) can be moved and reshaped but not deleted.</p>
+    <div style="text-align:right"><button id="helpClose">Close</button></div>
+  </div>
+  <script type="module" src="/src/editor/editor.js"></script>
+</body>
+</html>

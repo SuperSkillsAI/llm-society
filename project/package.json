@@ -1,0 +1,37 @@
+{
+  "name": "all-worlds",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5190",
+    "build": "vite build",
+    "preview": "vite preview --port 5190",
+    "test": "node --test test/*.test.js",
+    "world": "node server/main.js",
+    "study": "node study/study.mjs",
+    "study:dry": "node study/study.mjs dry --fresh",
+    "study:selftest": "node study/tools/selftest.mjs"
+  },
+  "dependencies": {
+    "llm-society-core": "file:../core",
+    "mediabunny": "1.61.4",
+    "recast-navigation": "0.43.1",
+    "three": "0.169.0",
+    "three-mesh-bvh": "0.8.3",
+    "ws": "8.22.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "meshoptimizer": "1.3.0",
+    "playwright-core": "1.63.0",
+    "sharp": "0.35.5",
+    "three-bvh-csg": "0.0.17",
+    "vite": "5.4.21"
+  },
+  "engines": {
+    "node": ">=22.13 <23"
+  }
+}

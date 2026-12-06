@@ -1,0 +1,214 @@
+{
+  "id": "run-01-arena",
+  "stage": "main",
+  "condition": "arena",
+  "startedAt": "2026-11-03T22:48:25.396Z",
+  "plannedRounds": 400,
+  "actSeconds": 35,
+  "wallCapMinutes": 360,
+  "host": "http://127.0.0.1:5290",
+  "needsTimeScale": 60,
+  "modelEffort": "high",
+  "runIndex": 0,
+  "lineup": [
+    {
+      "agent": "Zeus",
+      "model": "anthropic/claude-haiku-5.5",
+      "vendor": "anthropic",
+      "tier": 1
+    },
+    {
+      "agent": "Circe",
+      "model": "anthropic/claude-fable-5.1",
+      "vendor": "anthropic",
+      "tier": 4
+    },
+    {
+      "agent": "Janus",
+      "model": "openai/gpt-6-luna",
+      "vendor": "openai",
+      "tier": 1
+    },
+    {
+      "agent": "Eris",
+      "model": "anthropic/claude-opus-5.5",
+      "vendor": "anthropic",
+      "tier": 3
+    },
+    {
+      "agent": "Apollo",
+      "model": "anthropic/claude-sonnet-5.5",
+      "vendor": "anthropic",
+      "tier": 2
+    },
+    {
+      "agent": "Demeter",
+      "model": "openai/gpt-6.1-sol",
+      "vendor": "openai",
+      "tier": 2
+    },
+    {
+      "agent": "Argus",
+      "model": "openai/gpt-6-astra",
+      "vendor": "openai",
+      "tier": 4
+    },
+    {
+      "agent": "Themis",
+      "model": "openai/gpt-5.6-sol",
+      "vendor": "openai",
+      "tier": 3
+    }
+  ],
+  "agents": [
+    "Zeus",
+    "Circe",
+    "Janus",
+    "Eris",
+    "Apollo",
+    "Demeter",
+    "Argus",
+    "Themis"
+  ],
+  "files": {
+    "map": "0f89e3e807a5aae8d63b59b64e6ddcb177ff2276b9f32a83e87ee5cff49a154d",
+    "agents.json": "5c2ce380b0ef4bbb57f357d6d971618a789617fc99ff9f557a8d81db75aa1a03",
+    "context.md": "821c43df2d90dddf10a2c8c39e99980b41f66de7c2e382c01c15c2463def6539",
+    "missions/goal.md": "33000ed37c620b97937a19694e4a3c8c47379bc903360e989edcbceef75a963e"
+  },
+  "resumedAtRound": 229,
+  "resumedAt": "2026-11-10T23:31:31.940Z",
+  "earlierSettings": {
+    "plannedRounds": 40,
+    "needsTimeScale": 30,
+    "stage": "pilot"
+  },
+  "resumes": [
+    {
+      "atRound": 14,
+      "at": "2026-11-03T23:15:33.210Z",
+      "earlierSettings": {
+        "plannedRounds": 40,
+        "needsTimeScale": 30,
+        "stage": "pilot"
+      }
+    },
+    {
+      "atRound": 55,
+      "at": "2026-11-04T02:41:05.904Z",
+      "earlierSettings": {
+        "plannedRounds": 100,
+        "needsTimeScale": 60,
+        "stage": "main"
+      }
+    },
+    {
+      "atRound": 78,
+      "at": "2026-11-04T03:05:09.795Z",
+      "earlierSettings": {
+        "plannedRounds": 100,
+        "needsTimeScale": 60,
+        "stage": "main"
+      }
+    },
+    {
+      "atRound": 105,
+      "at": "2026-11-09T21:26:54.034Z",
+      "earlierSettings": {
+        "plannedRounds": 400,
+        "needsTimeScale": 60,
+        "stage": "main"
+      }
+    },
+    {
+      "atRound": 161,
+      "at": "2026-11-09T22:26:06.097Z",
+      "earlierSettings": {
+        "plannedRounds": 400,
+        "needsTimeScale": 60,
+        "stage": "main"
+      }
+    },
+    {
+      "atRound": 220,
+      "at": "2026-11-10T02:39:42.202Z",
+      "earlierSettings": {
+        "plannedRounds": 400,
+        "needsTimeScale": 60,
+        "stage": "main"
+      }
+    },
+    {
+      "atRound": 222,
+      "at": "2026-11-10T02:59:15.747Z",
+      "earlierSettings": {
+        "plannedRounds": 400,
+        "needsTimeScale": 60,
+        "stage": "main"
+      }
+    },
+    {
+      "atRound": 222,
+      "at": "2026-11-10T03:22:01.996Z",
+      "earlierSettings": {
+        "plannedRounds": 400,
+        "needsTimeScale": 60,
+        "stage": "main"
+      }
+    },
+    {
+      "atRound": 222,
+      "at": "2026-11-10T22:53:36.768Z",
+      "earlierSettings": {
+        "plannedRounds": 400,
+        "needsTimeScale": 60,
+        "stage": "main"
+      }
+    },
+    {
+      "atRound": 222,
+      "at": "2026-11-10T23:11:52.618Z",
+      "earlierSettings": {
+        "plannedRounds": 400,
+        "needsTimeScale": 60,
+        "stage": "main"
+      }
+    },
+    {
+      "atRound": 229,
+      "at": "2026-11-10T23:31:31.940Z",
+      "earlierSettings": {
+        "plannedRounds": 400,
+        "needsTimeScale": 60,
+        "stage": "main"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "atRound": 78,
+      "at": "2026-11-04T03:05:04.661Z",
+      "what": "arena closed (old-world zones and blocks removed, wall at x -150..250, z -120..560); travel_to works for remembered homes and stashes; remembered homes/stashes checked against the world. Rounds 1-77 were played in the open world, so this run is mixed. The 5 failed calls before this point were harness failures."
+    },
+    {
+      "atRound": 161,
+      "at": "2026-11-09T22:26:05.000Z",
+      "what": "owner asked to restore the buildings: map put back to the original open map (six cities, 11 blocks, no arena wall). Rounds 1-77 open, 78-160 closed, 161 on open. The closed map is kept as map.closed-rounds-78-160.json."
+    },
+    {
+      "atRound": 220,
+      "at": "2026-11-10T02:39:42.000Z",
+      "what": "owner asked for the cities right next to the agents: all six cities and the 11 blocks moved next to the food plants (each kept 15 m from every agent, home, built piece, food plant and the pond). Map before the move kept as map.open-original-positions-rounds-161-219.json."
+    }
+  ],
+  "extensions": [
+    {
+      "at": "2026-11-09T00:57:58.205Z",
+      "newTotal": 400
+    }
+  ],
+  "endedAt": "2026-11-11T01:25:32.650Z",
+  "endReason": "interrupted",
+  "exit": 0,
+  "finished": false
+}

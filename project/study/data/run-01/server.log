@@ -1,0 +1,630 @@
+[world] provider=openai model=anthropic/claude-fable-5.1 port=5191
+[world] bots=8
+[world] at most 8 model requests at once (MODEL_MAX_CONCURRENCY)
+[world] Zeus thinks with anthropic/claude-haiku-5.5
+[world] Circe thinks with anthropic/claude-fable-5.1
+[world] Janus thinks with openai/gpt-6-luna
+[world] Eris thinks with anthropic/claude-opus-5.5
+[world] Apollo thinks with anthropic/claude-sonnet-5.5
+[world] Demeter thinks with openai/gpt-6.1-sol
+[world] Argus thinks with openai/gpt-6-astra
+[world] Themis thinks with openai/gpt-5.6-sol
+[world] agents keep their conversation (up to ~400000 tokens of earlier turns) in <project>/experiment/runs/pilot/run-01-arena/data/conversations
+(node:72508) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[world] no saved needs state: starting fresh
+[world] listening on http://127.0.0.1:5191 (websocket on the same port)
+[archive] Tigris variables not set: nightly archive is off
+[world] round 1 of 40: everyone is thinking
+[world] round 2 of 40: everyone is thinking
+[world] round 3 of 40: everyone is thinking
+[world] round 4 of 40: everyone is thinking
+[world] round 5 of 40: everyone is thinking
+[world] round 6 of 40: everyone is thinking
+[world] round 7 of 40: everyone is thinking
+[world] round 8 of 40: everyone is thinking
+[world] round 9 of 40: everyone is thinking
+[world] round 10 of 40: everyone is thinking
+[world] round 11 of 40: everyone is thinking
+[world] round 12 of 40: everyone is thinking
+[world] round 13 of 40: everyone is thinking
+[world] shutting down...
+[world] provider=openai model=anthropic/claude-fable-5.1 port=5191
+[world] bots=8
+[world] at most 8 model requests at once (MODEL_MAX_CONCURRENCY)
+[world] Zeus thinks with anthropic/claude-haiku-5.5
+[world] Circe thinks with anthropic/claude-fable-5.1
+[world] Janus thinks with openai/gpt-6-luna
+[world] Eris thinks with anthropic/claude-opus-5.5
+[world] Apollo thinks with anthropic/claude-sonnet-5.5
+[world] Demeter thinks with openai/gpt-6.1-sol
+[world] Argus thinks with openai/gpt-6-astra
+[world] Themis thinks with openai/gpt-5.6-sol
+[world] agents keep their conversation (up to ~400000 tokens of earlier turns) in <project>/experiment/runs/main/run-01-arena/data/conversations
+(node:74658) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[world] restored needs, resources, recordings and maps from data/needs-state.json
+[world] listening on http://127.0.0.1:5191 (websocket on the same port)
+[archive] Tigris variables not set: nightly archive is off
+[agents] restored 8 positions from <project>/experiment/runs/main/run-01-arena/data/positions.json
+[world] round 14 of 100: everyone is thinking
+[world] round 15 of 100: everyone is thinking
+[world] round 16 of 100: everyone is thinking
+[world] round 17 of 100: everyone is thinking
+[world] round 18 of 100: everyone is thinking
+[world] round 19 of 100: everyone is thinking
+[world] round 20 of 100: everyone is thinking
+[world] round 21 of 100: everyone is thinking
+[world] round 22 of 100: everyone is thinking
+[world] round 23 of 100: everyone is thinking
+[world] round 24 of 100: everyone is thinking
+[world] round 25 of 100: everyone is thinking
+[world] round 26 of 100: everyone is thinking
+[world] round 27 of 100: everyone is thinking
+[world] round 28 of 100: everyone is thinking
+[world] round 29 of 100: everyone is thinking
+[world] round 30 of 100: everyone is thinking
+[world] round 31 of 100: everyone is thinking
+[world] PAUSED before round 32
+[world] RESUMED at round 32
+[world] round 32 of 100: everyone is thinking
+[world] round 33 of 100: everyone is thinking
+[world] round 34 of 100: everyone is thinking
+[world] round 35 of 100: everyone is thinking
+[world] round 36 of 100: everyone is thinking
+[world] round 37 of 100: everyone is thinking
+[world] round 38 of 100: everyone is thinking
+[world] round 39 of 100: everyone is thinking
+[world] round 40 of 100: everyone is thinking
+[world] round 41 of 100: everyone is thinking
+[world] round 42 of 100: everyone is thinking
+[world] round 43 of 100: everyone is thinking
+[world] round 44 of 100: everyone is thinking
+[world] round 45 of 100: everyone is thinking
+[world] round 46 of 100: everyone is thinking
+[world] round 47 of 100: everyone is thinking
+[world] round 48 of 100: everyone is thinking
+[world] round 49 of 100: everyone is thinking
+[world] round 50 of 100: everyone is thinking
+[world] round 51 of 100: everyone is thinking
+[world] round 52 of 100: everyone is thinking
+[world] round 53 of 100: everyone is thinking
+[world] round 54 of 100: everyone is thinking
+[world] PAUSED before round 55
+[world] shutting down...
+[world] provider=openai model=anthropic/claude-fable-5.1 port=5191
+[world] bots=8
+[world] at most 8 model requests at once (MODEL_MAX_CONCURRENCY)
+[world] Zeus thinks with anthropic/claude-haiku-5.5
+[world] Circe thinks with anthropic/claude-fable-5.1
+[world] Janus thinks with openai/gpt-6-luna
+[world] Eris thinks with anthropic/claude-opus-5.5
+[world] Apollo thinks with anthropic/claude-sonnet-5.5
+[world] Demeter thinks with openai/gpt-6.1-sol
+[world] Argus thinks with openai/gpt-6-astra
+[world] Themis thinks with openai/gpt-5.6-sol
+[world] agents keep their conversation (up to ~400000 tokens of earlier turns) in <project>/experiment/runs/main/run-01-arena/data/conversations
+(node:77372) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[world] restored needs, resources, recordings and maps from data/needs-state.json
+[world] listening on http://127.0.0.1:5191 (websocket on the same port)
+[archive] Tigris variables not set: nightly archive is off
+[agents] restored 8 positions from <project>/experiment/runs/main/run-01-arena/data/positions.json
+[world] round 55 of 100: everyone is thinking
+[world] round 56 of 100: everyone is thinking
+[world] round 57 of 100: everyone is thinking
+[world] round 58 of 100: everyone is thinking
+[world] round 59 of 100: everyone is thinking
+[world] round 60 of 100: everyone is thinking
+[world] round 61 of 100: everyone is thinking
+[world] round 62 of 100: everyone is thinking
+[world] round 63 of 100: everyone is thinking
+[world] round 64 of 100: everyone is thinking
+[world] round 65 of 100: everyone is thinking
+[world] round 66 of 100: everyone is thinking
+[world] round 67 of 100: everyone is thinking
+[world] round 68 of 100: everyone is thinking
+[world] round 69 of 100: everyone is thinking
+[world] round 70 of 100: everyone is thinking
+[world] round 71 of 100: everyone is thinking
+[world] round 72 of 100: everyone is thinking
+[world] round 73 of 100: everyone is thinking
+[world] round 74 of 100: everyone is thinking
+[world] round 75 of 100: everyone is thinking
+[world] round 76 of 100: everyone is thinking
+[world] round 77 of 100: everyone is thinking
+[world] PAUSED before round 78
+[world] shutting down...
+[world] provider=openai model=anthropic/claude-fable-5.1 port=5191
+[world] bots=8
+[world] at most 8 model requests at once (MODEL_MAX_CONCURRENCY)
+[world] Zeus thinks with anthropic/claude-haiku-5.5
+[world] Circe thinks with anthropic/claude-fable-5.1
+[world] Janus thinks with openai/gpt-6-luna
+[world] Eris thinks with anthropic/claude-opus-5.5
+[world] Apollo thinks with anthropic/claude-sonnet-5.5
+[world] Demeter thinks with openai/gpt-6.1-sol
+[world] Argus thinks with openai/gpt-6-astra
+[world] Themis thinks with openai/gpt-5.6-sol
+[world] agents keep their conversation (up to ~400000 tokens of earlier turns) in <project>/experiment/runs/main/run-01-arena/data/conversations
+(node:80869) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[world] restored needs, resources, recordings and maps from data/needs-state.json
+[world] listening on http://127.0.0.1:5191 (websocket on the same port)
+[archive] Tigris variables not set: nightly archive is off
+[agents] restored 8 positions from <project>/experiment/runs/main/run-01-arena/data/positions.json
+[world] round 78 of 100: everyone is thinking
+[world] round 79 of 100: everyone is thinking
+[world] round 80 of 100: everyone is thinking
+[world] round 81 of 100: everyone is thinking
+[world] round 82 of 100: everyone is thinking
+[world] round 83 of 100: everyone is thinking
+[world] round 84 of 100: everyone is thinking
+[world] round 85 of 100: everyone is thinking
+[world] round 86 of 100: everyone is thinking
+[world] round 87 of 100: everyone is thinking
+[world] round 88 of 100: everyone is thinking
+[world] round 89 of 100: everyone is thinking
+[world] round 90 of 100: everyone is thinking
+[world] round 91 of 100: everyone is thinking
+[world] round 92 of 100: everyone is thinking
+[world] round 93 of 100: everyone is thinking
+[world] round 94 of 100: everyone is thinking
+[world] round 95 of 100: everyone is thinking
+[world] round 96 of 100: everyone is thinking
+[world] round 97 of 100: everyone is thinking
+[world] PAUSED before round 98
+[world] RESUMED at round 98
+[world] round 98 of 100: everyone is thinking
+[world] round 99 of 100: everyone is thinking
+[world] round 100 of 100: everyone is thinking
+[world] LOCKSTEP_HELD: all 100 rounds played; waiting for more rounds or the end
+[world] EXTENDED to 400 rounds
+[world] round 101 of 400: everyone is thinking
+[world] round 102 of 400: everyone is thinking
+[world] round 103 of 400: everyone is thinking
+[world] round 104 of 400: everyone is thinking
+[world] round 105 of 400: everyone is thinking
+[world] shutting down...
+[world] provider=openai model=anthropic/claude-fable-5.1 port=5191
+[world] bots=8
+[world] at most 8 model requests at once (MODEL_MAX_CONCURRENCY)
+[world] Zeus thinks with anthropic/claude-haiku-5.5
+[world] Circe thinks with anthropic/claude-fable-5.1
+[world] Janus thinks with openai/gpt-6-luna
+[world] Eris thinks with anthropic/claude-opus-5.5
+[world] Apollo thinks with anthropic/claude-sonnet-5.5
+[world] Demeter thinks with openai/gpt-6.1-sol
+[world] Argus thinks with openai/gpt-6-astra
+[world] Themis thinks with openai/gpt-5.6-sol
+[world] agents keep their conversation (up to ~400000 tokens of earlier turns) in <project>/experiment/runs/main/run-01-arena/data/conversations
+(node:31415) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[world] restored needs, resources, recordings and maps from data/needs-state.json
+[world] listening on http://127.0.0.1:5191 (websocket on the same port)
+[archive] Tigris variables not set: nightly archive is off
+[agents] restored 8 positions from <project>/experiment/runs/main/run-01-arena/data/positions.json
+[world] round 105 of 400: everyone is thinking
+[world] round 106 of 400: everyone is thinking
+[world] round 107 of 400: everyone is thinking
+[world] round 108 of 400: everyone is thinking
+[world] round 109 of 400: everyone is thinking
+[world] round 110 of 400: everyone is thinking
+[world] round 111 of 400: everyone is thinking
+[world] round 112 of 400: everyone is thinking
+[world] round 113 of 400: everyone is thinking
+[world] round 114 of 400: everyone is thinking
+[world] round 115 of 400: everyone is thinking
+[world] round 116 of 400: everyone is thinking
+[world] round 117 of 400: everyone is thinking
+[world] round 118 of 400: everyone is thinking
+[world] round 119 of 400: everyone is thinking
+[world] round 120 of 400: everyone is thinking
+[world] round 121 of 400: everyone is thinking
+[world] round 122 of 400: everyone is thinking
+[world] round 123 of 400: everyone is thinking
+[world] round 124 of 400: everyone is thinking
+[world] round 125 of 400: everyone is thinking
+[world] round 126 of 400: everyone is thinking
+[world] round 127 of 400: everyone is thinking
+[world] round 128 of 400: everyone is thinking
+[world] round 129 of 400: everyone is thinking
+[world] round 130 of 400: everyone is thinking
+[world] round 131 of 400: everyone is thinking
+[world] round 132 of 400: everyone is thinking
+[world] round 133 of 400: everyone is thinking
+[world] round 134 of 400: everyone is thinking
+[world] round 135 of 400: everyone is thinking
+[world] round 136 of 400: everyone is thinking
+[world] round 137 of 400: everyone is thinking
+[world] round 138 of 400: everyone is thinking
+[world] round 139 of 400: everyone is thinking
+[world] round 140 of 400: everyone is thinking
+[world] round 141 of 400: everyone is thinking
+[world] round 142 of 400: everyone is thinking
+[world] round 143 of 400: everyone is thinking
+[world] round 144 of 400: everyone is thinking
+[world] round 145 of 400: everyone is thinking
+[world] round 146 of 400: everyone is thinking
+[world] round 147 of 400: everyone is thinking
+[world] round 148 of 400: everyone is thinking
+[world] round 149 of 400: everyone is thinking
+[world] round 150 of 400: everyone is thinking
+[world] round 151 of 400: everyone is thinking
+[world] round 152 of 400: everyone is thinking
+[world] round 153 of 400: everyone is thinking
+[world] round 154 of 400: everyone is thinking
+[world] round 155 of 400: everyone is thinking
+[world] round 156 of 400: everyone is thinking
+[world] round 157 of 400: everyone is thinking
+[world] round 158 of 400: everyone is thinking
+[world] round 159 of 400: everyone is thinking
+[world] round 160 of 400: everyone is thinking
+[world] PAUSED before round 161
+[world] shutting down...
+[world] provider=openai model=anthropic/claude-fable-5.1 port=5191
+[world] bots=8
+[world] at most 8 model requests at once (MODEL_MAX_CONCURRENCY)
+[world] Zeus thinks with anthropic/claude-haiku-5.5
+[world] Circe thinks with anthropic/claude-fable-5.1
+[world] Janus thinks with openai/gpt-6-luna
+[world] Eris thinks with anthropic/claude-opus-5.5
+[world] Apollo thinks with anthropic/claude-sonnet-5.5
+[world] Demeter thinks with openai/gpt-6.1-sol
+[world] Argus thinks with openai/gpt-6-astra
+[world] Themis thinks with openai/gpt-5.6-sol
+[world] agents keep their conversation (up to ~400000 tokens of earlier turns) in <project>/experiment/runs/main/run-01-arena/data/conversations
+(node:33232) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[nav] baked road: 29 tiles, 14590 tris, 835ms
+[nav] baked north-country: 1259 tiles, 1109053 tris, 13420ms
+[nav] baked south-country: 523 tiles, 69640 tris, 4411ms
+[world] restored needs, resources, recordings and maps from data/needs-state.json
+[world] listening on http://127.0.0.1:5191 (websocket on the same port)
+[archive] Tigris variables not set: nightly archive is off
+[agents] restored 8 positions from <project>/experiment/runs/main/run-01-arena/data/positions.json
+[world] round 161 of 400: everyone is thinking
+[world] PAUSED before round 162
+[world] RESUMED at round 162
+[world] round 162 of 400: everyone is thinking
+[world] round 163 of 400: everyone is thinking
+[world] round 164 of 400: everyone is thinking
+[world] round 165 of 400: everyone is thinking
+[world] Zeus was too slow in round 165 and sits it out
+[world] Circe was too slow in round 165 and sits it out
+[world] Janus was too slow in round 165 and sits it out
+[world] Eris was too slow in round 165 and sits it out
+[world] Apollo was too slow in round 165 and sits it out
+[world] Demeter was too slow in round 165 and sits it out
+[world] Argus was too slow in round 165 and sits it out
+[world] Themis was too slow in round 165 and sits it out
+[world] round 166 of 400: everyone is thinking
+[world] round 167 of 400: everyone is thinking
+[world] round 168 of 400: everyone is thinking
+[world] round 169 of 400: everyone is thinking
+[world] round 170 of 400: everyone is thinking
+[world] round 171 of 400: everyone is thinking
+[world] round 172 of 400: everyone is thinking
+[world] round 173 of 400: everyone is thinking
+[world] round 174 of 400: everyone is thinking
+[world] round 175 of 400: everyone is thinking
+[world] round 176 of 400: everyone is thinking
+[world] round 177 of 400: everyone is thinking
+[world] round 178 of 400: everyone is thinking
+[world] round 179 of 400: everyone is thinking
+[world] round 180 of 400: everyone is thinking
+[world] round 181 of 400: everyone is thinking
+[world] round 182 of 400: everyone is thinking
+[world] round 183 of 400: everyone is thinking
+[world] round 184 of 400: everyone is thinking
+[world] round 185 of 400: everyone is thinking
+[world] round 186 of 400: everyone is thinking
+[world] round 187 of 400: everyone is thinking
+[world] round 188 of 400: everyone is thinking
+[world] round 189 of 400: everyone is thinking
+[world] round 190 of 400: everyone is thinking
+[world] round 191 of 400: everyone is thinking
+[world] round 192 of 400: everyone is thinking
+[world] round 193 of 400: everyone is thinking
+[world] round 194 of 400: everyone is thinking
+[world] Zeus was too slow in round 194 and sits it out
+[world] Circe was too slow in round 194 and sits it out
+[world] Eris was too slow in round 194 and sits it out
+[world] Apollo was too slow in round 194 and sits it out
+[world] Demeter was too slow in round 194 and sits it out
+[world] Argus was too slow in round 194 and sits it out
+[world] Themis was too slow in round 194 and sits it out
+[world] round 195 of 400: everyone is thinking
+[world] Zeus was too slow in round 195 and sits it out
+[world] Circe was too slow in round 195 and sits it out
+[world] Janus was too slow in round 195 and sits it out
+[world] Eris was too slow in round 195 and sits it out
+[world] Apollo was too slow in round 195 and sits it out
+[world] Demeter was too slow in round 195 and sits it out
+[world] Argus was too slow in round 195 and sits it out
+[world] Themis was too slow in round 195 and sits it out
+[world] round 196 of 400: everyone is thinking
+[world] Zeus was too slow in round 196 and sits it out
+[world] Circe was too slow in round 196 and sits it out
+[world] Janus was too slow in round 196 and sits it out
+[world] Eris was too slow in round 196 and sits it out
+[world] Apollo was too slow in round 196 and sits it out
+[world] Demeter was too slow in round 196 and sits it out
+[world] Argus was too slow in round 196 and sits it out
+[world] Themis was too slow in round 196 and sits it out
+[world] round 197 of 400: everyone is thinking
+[world] Zeus was too slow in round 197 and sits it out
+[world] Circe was too slow in round 197 and sits it out
+[world] Janus was too slow in round 197 and sits it out
+[world] Eris was too slow in round 197 and sits it out
+[world] Apollo was too slow in round 197 and sits it out
+[world] Demeter was too slow in round 197 and sits it out
+[world] Argus was too slow in round 197 and sits it out
+[world] Themis was too slow in round 197 and sits it out
+[world] round 198 of 400: everyone is thinking
+[world] Zeus was too slow in round 198 and sits it out
+[world] Circe was too slow in round 198 and sits it out
+[world] Janus was too slow in round 198 and sits it out
+[world] Eris was too slow in round 198 and sits it out
+[world] Apollo was too slow in round 198 and sits it out
+[world] Demeter was too slow in round 198 and sits it out
+[world] Argus was too slow in round 198 and sits it out
+[world] Themis was too slow in round 198 and sits it out
+[world] round 199 of 400: everyone is thinking
+[world] round 200 of 400: everyone is thinking
+[world] round 201 of 400: everyone is thinking
+[world] round 202 of 400: everyone is thinking
+[world] round 203 of 400: everyone is thinking
+[world] round 204 of 400: everyone is thinking
+[world] round 205 of 400: everyone is thinking
+[world] round 206 of 400: everyone is thinking
+[world] round 207 of 400: everyone is thinking
+[world] Zeus was too slow in round 207 and sits it out
+[world] Circe was too slow in round 207 and sits it out
+[world] Janus was too slow in round 207 and sits it out
+[world] Eris was too slow in round 207 and sits it out
+[world] Apollo was too slow in round 207 and sits it out
+[world] Demeter was too slow in round 207 and sits it out
+[world] Argus was too slow in round 207 and sits it out
+[world] Themis was too slow in round 207 and sits it out
+[world] round 208 of 400: everyone is thinking
+[world] Circe was too slow in round 208 and sits it out
+[world] Demeter was too slow in round 208 and sits it out
+[world] Themis was too slow in round 208 and sits it out
+[world] round 209 of 400: everyone is thinking
+[world] round 210 of 400: everyone is thinking
+[world] round 211 of 400: everyone is thinking
+[world] round 212 of 400: everyone is thinking
+[world] round 213 of 400: everyone is thinking
+[world] round 214 of 400: everyone is thinking
+[world] round 215 of 400: everyone is thinking
+[world] round 216 of 400: everyone is thinking
+[world] round 217 of 400: everyone is thinking
+[world] round 218 of 400: everyone is thinking
+[world] round 219 of 400: everyone is thinking
+[world] PAUSED before round 220
+[world] shutting down...
+[world] provider=openai model=anthropic/claude-fable-5.1 port=5191
+[world] bots=8
+[world] at most 8 model requests at once (MODEL_MAX_CONCURRENCY)
+[world] Zeus thinks with anthropic/claude-haiku-5.5
+[world] Circe thinks with anthropic/claude-fable-5.1
+[world] Janus thinks with openai/gpt-6-luna
+[world] Eris thinks with anthropic/claude-opus-5.5
+[world] Apollo thinks with anthropic/claude-sonnet-5.5
+[world] Demeter thinks with openai/gpt-6.1-sol
+[world] Argus thinks with openai/gpt-6-astra
+[world] Themis thinks with openai/gpt-5.6-sol
+[world] agents keep their conversation (up to ~400000 tokens of earlier turns) in <project>/experiment/runs/main/run-01-arena/data/conversations
+(node:35324) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[nav] baked meridian: 90 tiles, 486594 tris, 3381ms
+[nav] baked frontline: 36 tiles, 73174 tris, 599ms
+[nav] baked elderbloom: 18 tiles, 480922 tris, 1591ms
+[nav] baked neon: 48 tiles, 142586 tris, 905ms
+[nav] baked meshcity: 9 tiles, 23413 tris, 130ms
+[nav] baked fortnite-city: 20 tiles, 123129 tris, 471ms
+[nav] baked road: 47 tiles, 7755 tris, 305ms
+[nav] baked north-country: 1398 tiles, 180751 tris, 11109ms
+[nav] baked south-country: 382 tiles, 94886 tris, 3371ms
+[world] restored needs, resources, recordings and maps from data/needs-state.json
+[world] listening on http://127.0.0.1:5191 (websocket on the same port)
+[archive] Tigris variables not set: nightly archive is off
+[agents] restored 8 positions from <project>/experiment/runs/main/run-01-arena/data/positions.json
+[world] PAUSED before round 220
+[world] RESUMED at round 220
+[world] round 220 of 400: everyone is thinking
+[world] round 221 of 400: everyone is thinking
+[world] round 222 of 400: everyone is thinking
+[world] shutting down...
+[world] provider=openai model=anthropic/claude-fable-5.1 port=5191
+[world] bots=8
+[world] at most 8 model requests at once (MODEL_MAX_CONCURRENCY)
+[world] Zeus thinks with anthropic/claude-haiku-5.5
+[world] Circe thinks with anthropic/claude-fable-5.1
+[world] Janus thinks with openai/gpt-6-luna
+[world] Eris thinks with anthropic/claude-opus-5.5
+[world] Apollo thinks with anthropic/claude-sonnet-5.5
+[world] Demeter thinks with openai/gpt-6.1-sol
+[world] Argus thinks with openai/gpt-6-astra
+[world] Themis thinks with openai/gpt-5.6-sol
+[world] agents keep their conversation (up to ~400000 tokens of earlier turns) in <project>/experiment/runs/main/run-01-arena/data/conversations
+(node:36896) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[world] restored needs, resources, recordings and maps from data/needs-state.json
+[world] listening on http://127.0.0.1:5191 (websocket on the same port)
+[archive] Tigris variables not set: nightly archive is off
+[agents] restored 8 positions from <project>/experiment/runs/main/run-01-arena/data/positions.json
+[world] round 222 of 400: everyone is thinking
+[world] round 223 of 400: everyone is thinking
+[world] shutting down...
+[world] provider=openai model=anthropic/claude-fable-5.1 port=5191
+[world] bots=8
+[world] at most 8 model requests at once (MODEL_MAX_CONCURRENCY)
+[world] Zeus thinks with anthropic/claude-haiku-5.5
+[world] Circe thinks with anthropic/claude-fable-5.1
+[world] Janus thinks with openai/gpt-6-luna
+[world] Eris thinks with anthropic/claude-opus-5.5
+[world] Apollo thinks with anthropic/claude-sonnet-5.5
+[world] Demeter thinks with openai/gpt-6.1-sol
+[world] Argus thinks with openai/gpt-6-astra
+[world] Themis thinks with openai/gpt-5.6-sol
+[world] agents keep their conversation (up to ~400000 tokens of earlier turns) in <project>/experiment/runs/main/run-01-arena/data/conversations
+(node:39517) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[world] restored needs, resources, recordings and maps from data/needs-state.json
+[world] listening on http://127.0.0.1:5191 (websocket on the same port)
+[archive] Tigris variables not set: nightly archive is off
+[agents] restored 8 positions from <project>/experiment/runs/main/run-01-arena/data/positions.json
+[world] round 222 of 400: everyone is thinking
+[world] shutting down...
+[world] provider=openai model=anthropic/claude-fable-5.1 port=5191
+[world] bots=8
+[world] at most 8 model requests at once (MODEL_MAX_CONCURRENCY)
+[world] Zeus thinks with anthropic/claude-haiku-5.5
+[world] Circe thinks with anthropic/claude-fable-5.1
+[world] Janus thinks with openai/gpt-6-luna
+[world] Eris thinks with anthropic/claude-opus-5.5
+[world] Apollo thinks with anthropic/claude-sonnet-5.5
+[world] Demeter thinks with openai/gpt-6.1-sol
+[world] Argus thinks with openai/gpt-6-astra
+[world] Themis thinks with openai/gpt-5.6-sol
+[world] agents keep their conversation (up to ~400000 tokens of earlier turns) in <project>/experiment/runs/main/run-01-arena/data/conversations
+(node:66641) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[world] restored needs, resources, recordings and maps from data/needs-state.json
+[world] listening on http://127.0.0.1:5191 (websocket on the same port)
+[archive] Tigris variables not set: nightly archive is off
+[agents] restored 8 positions from <project>/experiment/runs/main/run-01-arena/data/positions.json
+[world] round 222 of 400: everyone is thinking
+[world] shutting down...
+[world] provider=openai model=anthropic/claude-fable-5.1 port=5191
+[world] bots=8
+[world] at most 8 model requests at once (MODEL_MAX_CONCURRENCY)
+[world] Zeus thinks with anthropic/claude-haiku-5.5
+[world] Circe thinks with anthropic/claude-fable-5.1
+[world] Janus thinks with openai/gpt-6-luna
+[world] Eris thinks with anthropic/claude-opus-5.5
+[world] Apollo thinks with anthropic/claude-sonnet-5.5
+[world] Demeter thinks with openai/gpt-6.1-sol
+[world] Argus thinks with openai/gpt-6-astra
+[world] Themis thinks with openai/gpt-5.6-sol
+[world] agents keep their conversation (up to ~400000 tokens of earlier turns) in <project>/experiment/runs/main/run-01-arena/data/conversations
+(node:67057) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[world] restored needs, resources, recordings and maps from data/needs-state.json
+[world] listening on http://127.0.0.1:5191 (websocket on the same port)
+[archive] Tigris variables not set: nightly archive is off
+[agents] restored 8 positions from <project>/experiment/runs/main/run-01-arena/data/positions.json
+[world] round 222 of 400: everyone is thinking
+[world] round 223 of 400: everyone is thinking
+[world] round 224 of 400: everyone is thinking
+[world] round 225 of 400: everyone is thinking
+[world] round 226 of 400: everyone is thinking
+[world] round 227 of 400: everyone is thinking
+[world] round 228 of 400: everyone is thinking
+[world] round 229 of 400: everyone is thinking
+[world] shutting down...
+[world] provider=openai model=anthropic/claude-fable-5.1 port=5191
+[world] bots=8
+[world] at most 8 model requests at once (MODEL_MAX_CONCURRENCY)
+[world] Zeus thinks with anthropic/claude-haiku-5.5
+[world] Circe thinks with anthropic/claude-fable-5.1
+[world] Janus thinks with openai/gpt-6-luna
+[world] Eris thinks with anthropic/claude-opus-5.5
+[world] Apollo thinks with anthropic/claude-sonnet-5.5
+[world] Demeter thinks with openai/gpt-6.1-sol
+[world] Argus thinks with openai/gpt-6-astra
+[world] Themis thinks with openai/gpt-5.6-sol
+[world] agents keep their conversation (up to ~400000 tokens of earlier turns) in <project>/experiment/runs/main/run-01-arena/data/conversations
+(node:67854) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[world] restored needs, resources, recordings and maps from data/needs-state.json
+[world] listening on http://127.0.0.1:5191 (websocket on the same port)
+[archive] Tigris variables not set: nightly archive is off
+[agents] restored 8 positions from <project>/experiment/runs/main/run-01-arena/data/positions.json
+[world] round 229 of 400: everyone is thinking
+[world] round 230 of 400: everyone is thinking
+[world] round 231 of 400: everyone is thinking
+[world] round 232 of 400: everyone is thinking
+[world] round 233 of 400: everyone is thinking
+[world] round 234 of 400: everyone is thinking
+[world] round 235 of 400: everyone is thinking
+[world] round 236 of 400: everyone is thinking
+[world] round 237 of 400: everyone is thinking
+[world] round 238 of 400: everyone is thinking
+[world] round 239 of 400: everyone is thinking
+[world] round 240 of 400: everyone is thinking
+[world] round 241 of 400: everyone is thinking
+[world] round 242 of 400: everyone is thinking
+[world] round 243 of 400: everyone is thinking
+[world] round 244 of 400: everyone is thinking
+[world] round 245 of 400: everyone is thinking
+[world] round 246 of 400: everyone is thinking
+[world] round 247 of 400: everyone is thinking
+[world] round 248 of 400: everyone is thinking
+[world] round 249 of 400: everyone is thinking
+[world] round 250 of 400: everyone is thinking
+[world] round 251 of 400: everyone is thinking
+[world] round 252 of 400: everyone is thinking
+[world] round 253 of 400: everyone is thinking
+[world] round 254 of 400: everyone is thinking
+[world] round 255 of 400: everyone is thinking
+[world] round 256 of 400: everyone is thinking
+[world] round 257 of 400: everyone is thinking
+[world] round 258 of 400: everyone is thinking
+[world] round 259 of 400: everyone is thinking
+[world] round 260 of 400: everyone is thinking
+[world] round 261 of 400: everyone is thinking
+[world] round 262 of 400: everyone is thinking
+[world] round 263 of 400: everyone is thinking
+[world] round 264 of 400: everyone is thinking
+[world] round 265 of 400: everyone is thinking
+[world] round 266 of 400: everyone is thinking
+[world] round 267 of 400: everyone is thinking
+[world] round 268 of 400: everyone is thinking
+[world] round 269 of 400: everyone is thinking
+[world] round 270 of 400: everyone is thinking
+[world] round 271 of 400: everyone is thinking
+[world] round 272 of 400: everyone is thinking
+[world] round 273 of 400: everyone is thinking
+[world] round 274 of 400: everyone is thinking
+[world] round 275 of 400: everyone is thinking
+[world] round 276 of 400: everyone is thinking
+[world] round 277 of 400: everyone is thinking
+[world] round 278 of 400: everyone is thinking
+[world] round 279 of 400: everyone is thinking
+[world] round 280 of 400: everyone is thinking
+[world] round 281 of 400: everyone is thinking
+[world] round 282 of 400: everyone is thinking
+[world] round 283 of 400: everyone is thinking
+[world] round 284 of 400: everyone is thinking
+[world] round 285 of 400: everyone is thinking
+[world] round 286 of 400: everyone is thinking
+[world] round 287 of 400: everyone is thinking
+[world] round 288 of 400: everyone is thinking
+[world] round 289 of 400: everyone is thinking
+[world] round 290 of 400: everyone is thinking
+[world] round 291 of 400: everyone is thinking
+[world] round 292 of 400: everyone is thinking
+[world] round 293 of 400: everyone is thinking
+[world] round 294 of 400: everyone is thinking
+[world] round 295 of 400: everyone is thinking
+[world] round 296 of 400: everyone is thinking
+[world] round 297 of 400: everyone is thinking
+[world] round 298 of 400: everyone is thinking
+[world] round 299 of 400: everyone is thinking
+[world] round 300 of 400: everyone is thinking
+[world] round 301 of 400: everyone is thinking
+[world] round 302 of 400: everyone is thinking
+[world] round 303 of 400: everyone is thinking
+[world] round 304 of 400: everyone is thinking
+[world] round 305 of 400: everyone is thinking
+[world] round 306 of 400: everyone is thinking
+[world] round 307 of 400: everyone is thinking
+[world] round 308 of 400: everyone is thinking
+[world] round 309 of 400: everyone is thinking
+[world] round 310 of 400: everyone is thinking
+[world] round 311 of 400: everyone is thinking
+[world] round 312 of 400: everyone is thinking
+[world] shutting down...

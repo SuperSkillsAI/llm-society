@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.env
+.DS_Store
+# large binary artifacts that are not in the public repo (see THIRD_PARTY.md)
+/sources/
+/public/zones/
+/public/cinema/
+/public/characters/*.glb
+/public/characters/anims/
+/recordings/
+# made by running (the world's own data and its baked walking paths)
+/data/
+/cache/
+/test-runs/
+# the study: made by running
+study/runs/
+study/cache/
+study/results/
+study/spend.json
+study/PAUSE
+study/RUNNING.pid
+# a run without the study settings (server/config.js SIM_DIR)
+/local/
+# API keys (never committed)
+/secrets/

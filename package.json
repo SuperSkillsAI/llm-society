@@ -1,0 +1,22 @@
+{
+  "name": "llm-society",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Eight AI agents, each driven by a different language model, share one simulated world. Headless world server, logged runs, and a static replay viewer.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13 <23"
+  },
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "setup": "node scripts/start.mjs --setup-only",
+    "simulate": "node project/tools/simulate.mjs",
+    "demo": "node scripts/serve-demo.mjs",
+    "test": "npm test --prefix core && npm test --prefix project",
+    "metrics": "node --disable-warning=ExperimentalWarning project/tools/metrics.mjs",
+    "numbers": "node --disable-warning=ExperimentalWarning project/tools/numbers.mjs",
+    "check": "node scripts/scan-secrets.mjs && node project/tools/numbers.mjs --check",
+    "replays": "node --disable-warning=ExperimentalWarning project/tools/export-replay.mjs project/study/data/run-01 demo/replays/run-01.json --label \"Run 1: eight real models\""
+  }
+}

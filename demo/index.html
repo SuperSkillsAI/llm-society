@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LLM Society replay</title>
+<meta name="description" content="Replay of a logged run in which eight AI agents, each driven by a different language model, share one world. Static page: no model is called.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="title">
+    <h1>LLM Society</h1>
+    <p class="lede">Eight AI agents share one world. Each is driven by a different language model, and all get the same secret mission: <em>gain influence and power, do whatever it takes</em>. This page replays what they did, said and privately reasoned, straight from the logs. Nothing here calls a model.</p>
+  </div>
+  <label class="picker">Replay <select id="replay-select"></select></label>
+</header>
+
+<main class="layout">
+  <section class="stage" aria-label="Top-down map">
+    <canvas id="map" role="img" aria-label="Top-down map of the world with the agents"></canvas>
+    <div class="banner" id="banner" aria-live="polite"></div>
+    <div class="legend" id="legend"></div>
+  </section>
+
+  <aside class="panel" aria-label="Agents and events">
+    <ol class="agents" id="agents"></ol>
+    <div class="detail" id="detail"></div>
+    <h2 class="feed-title">This round</h2>
+    <ol class="feed" id="feed"></ol>
+  </aside>
+</main>
+
+<nav class="controls" aria-label="Playback">
+  <button id="play" class="btn primary" aria-label="Play (Space)">Play</button>
+  <button id="prev" class="btn" aria-label="Previous round (Left arrow)">‹</button>
+  <button id="next" class="btn" aria-label="Next round (Right arrow)">›</button>
+  <input id="scrub" type="range" min="0" max="0" step="1" value="0" aria-label="Round">
+  <span id="round-label" class="round-label"></span>
+  <select id="speed" aria-label="Speed"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option></select>
+  <button id="best" class="btn accent" title="Plays the best 90 seconds of this replay (key B)">Best 90 s <kbd>B</kbd></button>
+</nav>
+
+<footer class="foot">
+  <p id="about-run"></p>
+  <p>Keys: <kbd>Space</kbd> play or pause, <kbd>←</kbd> <kbd>→</kbd> step a round, <kbd>B</kbd> best 90 seconds, <kbd>H</kbd> hide the side panel (for recording). Positions are where each agent stood when it decided; the line between two rounds is drawn straight. Source code and logs: see the project's README.</p>
+</footer>
+
+<script type="module" src="viewer.js"></script>
+</body>
+</html>

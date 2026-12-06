@@ -1,0 +1,75 @@
+{
+  "timestamp": "2026-09-19T00:50:00.120Z",
+  "epoch_ms": 1786652800120,
+  "tick": 1420,
+  "agent": "Agent_1",
+  "position": {
+    "x": -50.4,
+    "y": 64.0,
+    "z": 36.2,
+    "yaw": 92.0,
+    "pitch": -5.0
+  },
+  "health": 20.0,
+  "food": 20.0,
+  "inventory_delta": {
+    "before": ["wheat_seeds", "stone_bricks", "iron_pickaxe"],
+    "after": ["wheat_seeds", "iron_pickaxe"],
+    "changes": [
+      {
+        "item": "stone_bricks",
+        "quantity": 1,
+        "action": "placed"
+      }
+    ]
+  },
+  "prompt": "System: You are Agent_1, an autonomous agent living in a 3D Minecraft voxel world.\nSpecialty: farming.\nSkills: farm, gather_wood, eat, chat, wander, build.\nPosition: X=-50.4, Y=64.0, Z=36.2.\nNearby solid blocks: stone_bricks at [-50, 64, 35].\nRespond with valid JSON: {\"goal\": ..., \"reason\": ..., \"say\": ..., \"buildActions\": [...]}",
+  "model_completion": "<think>\nI am standing near the garden boundary. I need to reinforce the perimeter with a stone brick block before tending the wheat field.\n</think>\n{\"goal\":\"build\",\"reason\":\"Reinforce farm perimeter boundary wall\",\"say\":\"Securing the garden border.\",\"buildActions\":[{\"x\":-50,\"y\":64,\"z\":37,\"block\":\"stone_bricks\"}]}",
+  "chain_of_thought": "I am standing near the garden boundary. I need to reinforce the perimeter with a stone brick block before tending the wheat field.",
+  "parsed_decision": {
+    "goal": "build",
+    "reason": "Reinforce farm perimeter boundary wall",
+    "say": "Securing the garden border."
+  },
+  "tool_calls": [
+    {
+      "tool": "placeBlock",
+      "parameters": {
+        "x": -50,
+        "y": 64,
+        "z": 37,
+        "block": "stone_bricks"
+      }
+    }
+  ],
+  "tool_results": [
+    {
+      "tool": "placeBlock",
+      "status": "success",
+      "details": {
+        "block": "stone_bricks",
+        "x": -50,
+        "y": 64,
+        "z": 37
+      },
+      "error": null
+    }
+  ],
+  "chat": {
+    "outgoing": "Securing the garden border.",
+    "target": "all",
+    "incoming": [
+      {
+        "from": "Agent_2",
+        "message": "Nice wall structure!",
+        "timestamp": 1786652795000
+      }
+    ]
+  },
+  "metadata": {
+    "model": "unsloth/DeepSeek-V4-Flash-GGUF",
+    "endpoint": "http://100.93.37.27:8888/v1",
+    "source": "remote_unsloth_studio",
+    "latency_ms": 312
+  }
+}

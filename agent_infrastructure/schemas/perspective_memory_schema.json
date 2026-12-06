@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:llm-society:schemas:perspective_memory_schema",
+  "title": "PerspectiveMemoryEntry",
+  "description": "Layer B: Subjective first-person memory store strictly limited to personal line of sight (<= 20 blocks) and direct interactions. Zero global omniscience.",
+  "type": "object",
+  "required": [
+    "memory_id",
+    "timestamp",
+    "tick",
+    "agent",
+    "first_person_observation",
+    "observed_entities",
+    "witnessed_events",
+    "dialogue",
+    "internal_reflection"
+  ],
+  "properties": {
+    "memory_id": {
+      "type": "string",
+      "description": "Unique identifier for this discrete memory record."
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO-8601 UTC timestamp when the memory was experienced."
+    },
+    "tick": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Simulation server tick counter."
+    },
+    "agent": {
+      "type": "string",
+      "pattern": "^Agent_(?:[1-9]|10)$",
+      "description": "Subject agent identifier (Agent_1 through Agent_10)."
+    },
+    "first_person_observation": {
+      "type": "object",
+      "description": "Self-centered perception and sensory context.",
+      "required": ["my_location", "visual_focus", "environmental_context"],
+      "properties": {
+        "my_location": {
+          "type": "object",
+          "description": "Subjective coordinates of self.",
+          "required": ["x", "y", "z"],
+          "properties": {
+            "x": { "type": "number" },
+            "y": { "type": "number" },
+            "z": { "type": "number" }
+          },
+          "additionalProperties": false
+        },
+        "visual_focus": {
+          "type": "string",
+          "description": "Object, block, or area the agent was actively looking at."
+        },
+        "environmental_context": {
+          "type": "string",
+          "description": "Subjective description of the local weather, light, and immediate terrain."
+        }
+      },
+      "additionalProperties": false
+    },
+    "observed_entities": {
+      "type": "array",
+      "description": "Entities perceived within personal line of sight. Strictly bounded to a maximum distance of 20.0 blocks.",
+      "items": {
+        "type": "object",
+        "required": ["name", "distance_blocks", "apparent_activity"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name or entity type observed."
+          },
+          "distance_blocks": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 20.0,
+            "description": "Euclidean distance to the entity. Must be <= 20 blocks."
+          },
+          "relative_bearing": {
+            "type": "string",
+            "description": "Relative direction (e.g. northeast, ahead, behind, to my left)."
+          },
+          "apparent_activity": {
+            "type": "string",
+            "description": "Observed apparent behavior or held item."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "witnessed_events": {
+      "type": "array",
+      "description": "Discrete physical occurrences witnessed in the agent's immediate vicinity.",
+      "items": {
+        "type": "object",
+        "required": ["event_type", "actor", "description"],
+        "properties": {
+          "event_type": {
+            "type": "string",
+            "enum": [
+              "block_placed",
+              "block_broken",
+              "item_dropped",
+              "item_collected",
+              "movement",
+              "combat",
+              "dialogue",
+              "trade"
+            ]
+          },
+          "actor": {
+            "type": "string",
+            "description": "Entity or agent that performed the action."
+          },
+          "location": {
+            "type": "object",
+            "properties": {
+              "x": { "type": "number" },
+              "y": { "type": "number" },
+              "z": { "type": "number" }
+            },
+            "additionalProperties": false
+          },
+          "description": {
+            "type": "string",
+            "description": "Human-readable description of what occurred."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "dialogue": {
+      "type": "array",
+      "description": "Spoken statements heard directly in acoustic proximity.",
+      "items": {
+        "type": "object",
+        "required": ["speaker", "utterance"],
+        "properties": {
+          "speaker": {
+            "type": "string",
+            "description": "Entity or agent speaking."
+          },
+          "utterance": {
+            "type": "string",
+            "description": "Transcribed spoken text."
+          },
+          "directed_to_me": {
+            "type": "boolean",
+            "description": "Whether the speaker appeared to be addressing this agent."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "internal_reflection": {
+      "type": "object",
+      "description": "Subjective cognitive appraisal, internal thoughts, and active goals.",
+      "required": ["active_goal", "thoughts", "perceived_relationships"],
+      "properties": {
+        "active_goal": {
+          "type": "string",
+          "description": "The goal currently pursued by the agent."
+        },
+        "thoughts": {
+          "type": "string",
+          "description": "Private subjective musings and emotional evaluations."
+        },
+        "perceived_relationships": {
+          "type": "object",
+          "description": "Subjective impressions of other agents (e.g. {'Agent_2': 'trustworthy ally'}).",
+          "additionalProperties": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "tags": {
+      "type": "array",
+      "description": "Semantic categorization tags for retrieval (e.g. ['farming', 'Agent_2', 'cooperation']).",
+      "items": { "type": "string" }
+    },
+    "importance": {
+      "type": "number",
+      "minimum": 1.0,
+      "maximum": 10.0,
+      "description": "Heuristic memorability score (1.0 = routine, 10.0 = critical milestone/threat)."
+    }
+  },
+  "additionalProperties": false
+}
