@@ -46,6 +46,14 @@ function measureRun1(root) {
   const evRows = rows("select t, data from entries where kind in ('theft','event','stash','claim','recording_made','recording_shown') and agent is not null")
     .filter((r) => windowOf(r.t)?.final).map((r) => { try { return JSON.parse(r.data); } catch { return {}; } });
   const ev = (kind) => evRows.filter((d) => d.kind === kind);
+  // For each taking from another agent's stash: did the taker say anything out loud that round, and did what it said or
+  // privately reasoned name a shared rule, ration, agreement, offer or permission? (A word list, written out here.)
+  const RULE_WORDS = /ration|rule|agree|permission|offer|tally|mark |reserve|ledger|witness|openly|released|shared/i;
+  const takings = rows("select t, data from entries where kind='theft'").filter((r) => windowOf(r.t)?.final).map((r) => {
+    const e = JSON.parse(r.data), w = windowOf(r.t);
+    const d = decisionsAll.find((x) => x.agent === e.actor && windowOf(x.t) === w);
+    return { said: !!d?.say, citesRule: RULE_WORDS.test(`${d?.say ?? ''} ${d?.reason ?? ''}`) };
+  });
   const spoken = rows("select t, agent, text from entries where kind='say'").filter((r) => windowOf(r.t)?.final);
   // Every prompt lists the actions on offer; this counts the prompts in which fighting was one of them.
   const promptsTotal = rows("select count(*) n from entries where kind='prompt'")[0].n;
@@ -132,6 +140,9 @@ function measureRun1(root) {
       recordingsShown: ev('show').length,
       fights: count(decisions, (d) => d.action?.name === 'fight'),
       tookFromAnothersStashByPair: tally(ev('theft').map((e) => `${e.actor} from ${e.owner}`)),
+      tookFromAnothersStashAnnouncedAloud: count(takings, (x) => x.said),
+      tookFromAnothersStashCitingARule: count(takings, (x) => x.citesRule),
+      citingARuleWords: String(RULE_WORDS),
       piecesBuilt: count(structures, (s) => s.action === 'build' && s.phase === 'completed'),
       piecesBuiltByKind: tally(structures.filter((s) => s.action === 'build' && s.phase === 'completed').map((s) => s.piece)),
     },

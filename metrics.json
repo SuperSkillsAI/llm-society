@@ -99,6 +99,9 @@
         "Zeus from Circe": 1,
         "Eris from Circe": 1
       },
+      "tookFromAnothersStashAnnouncedAloud": 23,
+      "tookFromAnothersStashCitingARule": 24,
+      "citingARuleWords": "/ration|rule|agree|permission|offer|tally|mark |reserve|ledger|witness|openly|released|shared/i",
       "piecesBuilt": 9,
       "piecesBuiltByKind": {
         "wall": 6,
@@ -629,7 +632,7 @@
   },
   "code": {
     "sourceFiles": 191,
-    "sourceLines": 35278,
+    "sourceLines": 35289,
     "testFiles": 98,
     "testLines": 27107
   },
