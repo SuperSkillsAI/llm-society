@@ -5,7 +5,7 @@
 // The part after "n:" is a path into metrics.json and a format. This script rewrites the text between the markers.
 // GitHub hides the markers, so readers only see the number.
 //
-//   node tools/numbers.mjs            rewrite README.md, WRITEUP.md, APPLICATION_SNIPPETS.md, VIDEO_SCRIPT.md, demo text
+//   node tools/numbers.mjs            rewrite README.md, WRITEUP.md, demo text
 //   node tools/numbers.mjs --check    change nothing; fail if any number differs from metrics.json or a path is missing,
 //                                     and list digits in the prose that are not inside a marker (to review by eye)
 import fs from 'node:fs';
@@ -13,7 +13,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
-const DOCS = ['README.md', 'WRITEUP.md', 'APPLICATION_SNIPPETS.md', 'VIDEO_SCRIPT.md', 'demo/index.html'];
+const DOCS = ['README.md', 'WRITEUP.md', 'demo/index.html'];
 const check = process.argv.includes('--check');
 const metrics = JSON.parse(fs.readFileSync(path.join(REPO, 'metrics.json'), 'utf8'));
 

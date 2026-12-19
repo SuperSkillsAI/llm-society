@@ -22,19 +22,19 @@ Everything in this repo was written for this project, except for the items below
 Exact versions are pinned in `project/package.json`, `core/package.json` and their lock files.
 
 ### Model outputs (`project/study/data/run-01/`)
-Run 1's logs hold the text that eight language models wrote during the run: Claude Haiku 5.5, Claude Sonnet 5.5, Claude Opus 5.5 and Claude Fable 5.1 (Anthropic), and GPT-6 Luna, GPT-6.1 Sol, GPT-5.6 Sol and GPT-6 Astra (OpenAI). All were called through OpenRouter on the owner's account. They are published as research data. The only changes are two scrubs, both recorded in `MANIFEST.json`: absolute file paths, and the account's workspace name.
+Run 1's logs hold the text that eight language models wrote during the run: Claude Haiku 5.5, Claude Sonnet 5.5, Claude Opus 5.5 and Claude Fable 5.1 (Anthropic), and GPT-6 Luna, GPT-6.1 Sol, GPT-5.6 Sol and GPT-6 Astra (OpenAI). All were called through OpenRouter on the project's account. They are published as research data. The only changes are two scrubs, both recorded in `MANIFEST.json`: absolute file paths, and the account's workspace name.
 
 ### Place names
 Run 1's world had six areas with these names: Meridian City, Frontline Zero Hour, Elderbloom Hollow, Neon Hollow, Mesh City and Fortnite City. They appear in the logs and in the demo map as labelled rectangles only. "Fortnite" is a trademark of Epic Games. This project is not affiliated with or endorsed by Epic Games, and contains no Epic Games content.
 
 ## What was left out, and why
-The owner's working copy has the files below. **They are not in this repo, and must not be added,** because their licences could not be confirmed:
+The files below are used in development but are **not in this repo**, because their licences could not be confirmed:
 
 | Left out | Where it came from | Why it is left out |
 |---|---|---|
 | `public/zones/fortnite-og.*` | A downloaded model of the Fortnite Chapter 1 map | Epic Games content. Not redistributable. |
 | `public/zones/elderbloom.*` | A downloaded 3D model (Elderbloom Hollow) | Source and licence not recorded |
-| `public/zones/fortnite-city.*` | Built from an AI-generated city (Higgsfield) with AI-generated textures and three owner-supplied texture photos | The generator's terms and the photos' sources were not recorded |
+| `public/zones/fortnite-city.*` | Built from an AI-generated city (Higgsfield) with AI-generated textures and three supplied texture photos | The generator's terms and the photos' sources were not recorded |
 | `public/zones/meridian.*`, `meshcity.*` | Built from downloaded building and prop models | Source and licence of each model not recorded |
 | `public/zones/neon.*`, `frontline.*`, `octree.*` | Built from earlier projects made with AI coding tools | Their bundled textures and models were not audited |
 | `public/characters/*.glb` and `anims/` | Rigged human characters and animation clips | Origin of the meshes and clips not recorded |

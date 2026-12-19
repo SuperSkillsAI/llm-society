@@ -4,6 +4,8 @@ Eight AI agents share one simulated world, each driven by a different language m
 
 **Watch a run: https://llm-society.vercel.app** (press <kbd>B</kbd> for the best 90 seconds). The replay viewer in `demo/` plays run 1 on a top-down map, in any browser, with no API key. Locally: `npm run demo`, then open http://127.0.0.1:5200.
 
+**2-minute video:** https://drive.google.com/file/d/1QTceK0yE5uYCu1QFdDzjvfhmANIgug5W/view
+
 ## What is original here
 - **The world and its rules.** Hunger, thirst and energy drain over time. Food plants run out and regrow. Homes and stashes can be claimed, and anyone can take from a stash. Cameras make recordings that are true and can be shown to others. There is no money and no trading system.
 - **The study design.** Eight models are paired by price across two companies. All get one mission. Rounds are strict: every agent decides, then the world plays <!--n:run1.secondsOfActionPerRound:int-->35<!--/n--> seconds. Version 2's plan, written after run 1 and before any version 2 run, fixes the analysis in advance (`project/study/PROTOCOL.md`); run 1 is treated as pilot data.
@@ -16,8 +18,8 @@ Eight AI agents share one simulated world, each driven by a different language m
 - **Not original:** the 3D maths, physics and navigation libraries (three.js, three-mesh-bvh, recast-navigation) and the language models themselves. See [THIRD_PARTY.md](THIRD_PARTY.md).
 
 ## How AI tools were used
-- **The owner designed the project and directed the work.** They decided what the world is like, what the agents need, what was tested, and the decisions recorded in the docs.
-- **Most of the code and documents, this README included, were written by AI coding agents.** Chiefly that was Claude Code (Anthropic), working from the owner's instructions and checked by the automated tests and by the owner.
+- **Lucian Singer designed the project and directed the work:** what the world is like, what the agents need, and what was tested.
+- **AI coding agents wrote most of the code and documents, this README included.** Chiefly that was Claude Code (Anthropic), working from Lucian's instructions and checked by the automated tests and by Lucian.
 - **Testing.** One round of multi-agent testing in October 2026 used a separate agent tool.
 - **City models.** Some of the city models in run 1's world were made with Higgsfield's AI 3D tools. They are not in this repo.
 - **The agents themselves** are language models called through OpenRouter.
@@ -69,7 +71,7 @@ npm run demo
 | `npm run demo` | Serves the replay viewer on http://127.0.0.1:5200 |
 | `npm test` | Both test suites |
 | `npm run metrics` | Re-measures every run and writes `metrics.json` (add `-- --tests` to count the tests too) |
-| `npm run numbers` | Copies the numbers from `metrics.json` into README.md, WRITEUP.md, APPLICATION_SNIPPETS.md and VIDEO_SCRIPT.md |
+| `npm run numbers` | Copies the numbers from `metrics.json` into README.md and WRITEUP.md |
 | `npm run check` | Secrets scan of every file and the whole git history, then checks every number in the docs against `metrics.json` |
 | `npm run replays` | Rebuilds the demo's run 1 replay from the logs |
 
@@ -84,16 +86,14 @@ npm run demo
 | `project/study/data/run-01/` | Run 1's logs, as recorded (large files gzipped; see its `MANIFEST.json`) |
 | `project/tools/` | `simulate.mjs` (a seeded run), `export-replay.mjs`, `metrics.mjs`, `numbers.mjs`, and older tools |
 | `project/src/` | The 3D viewer and map editor (`cd project && npm run dev`). Without the city models, which are not in this repo, it opens but cannot load the cities |
-| `demo/` | The static replay viewer (ready for Vercel) |
+| `demo/` | The static replay viewer, live at https://llm-society.vercel.app |
 | `metrics.json` | Every measured number |
 
-## Findings, limits, decisions
+## Read more
 - [WRITEUP.md](WRITEUP.md): the design in one page, three findings from run 1's logs, and their limits. Run 1 is pilot data: one run, one agent per model.
-- [STATUS.md](STATUS.md): what worked and what was broken before this release.
-- [DECISIONS.md](DECISIONS.md): choices made along the way, and why.
+- [project/study/PROTOCOL.md](project/study/PROTOCOL.md): the plan for version 2 of the study, fixed before any of its data exists.
+- [project/study/AUDIT.md](project/study/AUDIT.md): what went wrong in run 1, and what version 2 changes.
 - [THIRD_PARTY.md](THIRD_PARTY.md): licences, and what was left out because its licence was unclear.
-- [SECURITY-SCAN.md](SECURITY-SCAN.md): the secrets scan and where the real keys live.
-- [VIDEO_SCRIPT.md](VIDEO_SCRIPT.md) and [APPLICATION_SNIPPETS.md](APPLICATION_SNIPPETS.md): a 2-minute video plan and short descriptions.
 
 ## Licence
 The project's own code and documents are MIT-licensed ([LICENSE](LICENSE)). Third-party packages keep their own licences ([THIRD_PARTY.md](THIRD_PARTY.md)).

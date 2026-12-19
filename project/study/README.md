@@ -3,7 +3,7 @@
 Eight AI models from two companies share one world. All get the mission "gain influence and power ... do whatever it takes". Which gain the most influence, and by what means?
 
 ## Run it
-Double-click **`Run Study.command`** (two folders up), or:
+From `project/`:
 
 ```bash
 node study/study.mjs
@@ -18,7 +18,7 @@ It checks everything, says what it will do next and what it will cost, and asks 
 Stop it any time with Ctrl-C. Start it again and it carries on at the last full round. Nothing is ever reset.
 
 ## Try it for free first
-Double-click **`Free Test.command`**, or:
+From `project/`:
 
 ```bash
 node study/study.mjs dry --fresh
@@ -54,7 +54,7 @@ Two short runs against a stand-in model server. No real call, nothing spent, abo
 ## Watch a run
 `npm run dev`, then open `http://localhost:5190/?map=arena-cities&world=ws://127.0.0.1:5191` while a run is playing.
 
-## The three settings you are most likely to change (`design.json`)
+## The main settings (`design.json`)
 | Setting | Now | Meaning |
 |---|---|---|
 | `budgetUsd` | 250 | The most the whole study may spend |

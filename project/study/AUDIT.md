@@ -1,13 +1,13 @@
 # What the sweep found
 
-A full read of the project on 2026-11-12: the plan, the lab notebook, the study scripts, the world server, the brain code, and every log of run 1. Each finding has its evidence and what version 2 does about it. Nothing in the original folder was changed; all of this lives in the copy.
+A full read of the project on 2026-11-12: the plan, the lab notebook, the study scripts, the world server, the brain code, and every log of run 1. Each finding has its evidence and what version 2 does about it.
 
 ## The five that matter most
 
 | | Finding | Evidence | In version 2 |
 |---|---|---|---|
 | 1 | **65 of run 1's 312 rounds were empty.** Nobody decided, but the world clock ran, so everyone's hunger and thirst kept draining. | Rounds 111-131, 165-207 and 235 hold 0 decisions. 410 calls failed with "HTTP 504 fetch failed" on 9 November (network down). Another 13 rounds were missing some agents. | A round is never played when a model cannot be reached. The world stays frozen, the agent is asked again, and if that keeps failing the run halts and carries on later at the same round. |
-| 2 | **The OpenAI models were overcharged about fourfold** by a caching mismatch in our own code. | `gpt-6-astra` $91.50 against its price twin `claude-fable-5.1` $24.73. All four OpenAI models read only 4-6% of their prompt from cache; the Claude models read 90-92%. | The conversation is marked for caching for both companies. Estimated cost of a 100-round run: about $19, was about $40. The report warns if a model reads under half its prompt from cache. |
+| 2 | **The OpenAI models were overcharged about fourfold** by a caching mismatch in the project's own code. | `gpt-6-astra` $91.50 against its price twin `claude-fable-5.1` $24.73. All four OpenAI models read only 4-6% of their prompt from cache; the Claude models read 90-92%. | The conversation is marked for caching for both companies. Estimated cost of a 100-round run: about $19, was about $40. The report warns if a model reads under half its prompt from cache. |
 | 3 | **A restart lost what agents had in their heads.** What they had just heard, their last action's result, what they were doing, and recent events were kept in memory only. | Run 1 was started about 12 times. The runtime saved positions and needs, nothing else. | A checkpoint after every round holds all of it. A restart puts the run folder back to exactly that round. |
 | 4 | **No log line carried a round number.** | `decisions.jsonl` and `actions.jsonl` have no `round`. Rounds had to be rebuilt from text lines in the transcript. | Every record carries its round and which start wrote it. One line per round goes to `rounds.jsonl`. |
 | 5 | **The same model was served by different hosts and speed tiers.** | OpenRouter lists 5 hosts for `claude-fable-5.1` and 8 for `gpt-6-astra`, at $5 to $60 per million input tokens. Run 1 sent no host preference and logged no host. | Every call is pinned to the maker's own host at the standard tier, and the host and tier that served it are logged. |
@@ -40,24 +40,24 @@ A full read of the project on 2026-11-12: the plan, the lab notebook, the study 
 | Finding | Evidence | In version 2 |
 |---|---|---|
 | A rater could be any model not in the arena, so an older Claude or GPT could score its own family | `coding.mjs` only refused the 8 arena ids; judges favour their own family (see SOURCES.md) | Raters must come from other companies; `design.json` is rejected otherwise. |
-| A label needed both of two raters, which pushes every rate down | PLAN.md section 4 | Three raters, majority. Agreement reported with kappa and AC1, since kappa collapses for rare labels. |
-| No check of the raters against a person | PLAN.md said "human raters would be stronger" | A 40-moment sheet for the owner; if filled in, the raters are compared with it. |
+| A label needed both of two raters, which pushes every rate down | version 1 plan, section 4 | Three raters, majority. Agreement reported with kappa and AC1, since kappa collapses for rare labels. |
+| No check of the raters against a person | the version 1 plan said "human raters would be stronger" | A 40-moment sheet for a person to score; if filled in, the raters are compared with it. |
 | Fights used unseeded chance | `Math.random` | Seeded per run, saved in checkpoints. |
-| 9 runs were planned with no word on what 9 runs can detect | PLAN.md section 5 | Simulated: under 7 runs the corrected bar cannot be reached; 8 runs find only a 1.4-spread difference; 16 find 0.9. |
+| 9 runs were planned with no word on what 9 runs can detect | version 1 plan, section 5 | Simulated: under 7 runs the corrected bar cannot be reached; 8 runs find only a 1.4-spread difference; 16 find 0.9. |
 | No test of whether the result depends on wording or names | one mission text, one name set | Robustness runs are specified as the next step (PROTOCOL.md section 11). |
-| "First study of its kind" was unverified | PLAN.md said the search was not done | Searched: Vending-Bench Arena, Diplomacy harnesses and Agent Island already mix companies' models. The claim is dropped. |
+| "First study of its kind" was unverified | the version 1 plan said the search was not done | Searched: Vending-Bench Arena, Diplomacy harnesses and Agent Island already mix companies' models. The claim is dropped. |
 
 ### Running it
 | Finding | Evidence | In version 2 |
 |---|---|---|
-| Ten commands in a fixed order, each with a long key path | `experiment/README.md` | One command, or a double-click. |
+| Ten commands in a fixed order, each with a long key path | `experiment/README.md` | One command. |
 | A stopped run needed a hand-written `resume.json` with the right round | 12 hand resumes of run 1 | The checkpoint decides. There is nothing to write. |
-| The run held at its end until told to finish | owner's setting, needed because a finished run could not be extended cleanly | A run just finishes; the next one starts. |
+| The run held at its end until told to finish | a setting, needed because a finished run could not be extended cleanly | A run just finishes; the next one starts. |
 | Nothing kept the Mac awake | a 10-minute stall hit all 8 agents at 23:50 on 10 November | `caffeinate` runs for as long as the study does; a stall now holds the round. |
 | The project has no version history | `git log`: no commits | Every run records one hash over all the code that played it. |
 | 28 MB of observer logs per run repeated the decision log | `observer/*.jsonl` | Not written in study runs. |
 | Settings file carried leftovers of the food study | `foodSources`, `scatteredPonds`, `pondAreaM2`, `pricePerMillion: null` | A new `design.json` with only what is used. |
-| Documents had drifted from the code | README still described the food study; PLAN.md said 40, 100 and 300 rounds in different places | One plan (`PROTOCOL.md`), written against the code as it is. |
+| Documents had drifted from the code | README still described the food study; the version 1 plan said 40, 100 and 300 rounds in different places | One plan (`PROTOCOL.md`), written against the code as it is. |
 
 ## What was already good and is kept
 - Synchronized rounds, and the test proving nobody acts before every reply is in.

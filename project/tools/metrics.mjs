@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Measures the runs on disk and writes metrics.json at the top of the repo. Every number in README.md, WRITEUP.md and
-// APPLICATION_SNIPPETS.md is copied from that file by tools/numbers.mjs; none is typed by hand.
+// Measures the runs on disk and writes metrics.json at the top of the repo. Every number in README.md and
+// WRITEUP.md is copied from that file by tools/numbers.mjs; none is typed by hand.
 //
 //   node tools/metrics.mjs [--tests]      --tests also runs both test suites and records how many pass
 //
